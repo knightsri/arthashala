@@ -1,0 +1,189 @@
+{
+  "id": "case-near-retiree",
+  "name": "Grace and Henry (case)",
+  "kind": "case",
+  "filingStatus": "mfj",
+  "stateCode": "AZ",
+  "stateRate": 2.5,
+  "persons": [
+    {
+      "id": "p1",
+      "label": "Grace",
+      "birthYear": 1963,
+      "employment": "employee",
+      "earnedIncome": 72000,
+      "coveredByPlan": true
+    },
+    {
+      "id": "p2",
+      "label": "Henry",
+      "birthYear": 1960,
+      "employment": "employee",
+      "earnedIncome": 88000,
+      "coveredByPlan": true
+    }
+  ],
+  "dependents": [],
+  "accounts": [
+    {
+      "id": "a1",
+      "type": "checking",
+      "label": "Checking",
+      "owner": "p1",
+      "balance": 12000
+    },
+    {
+      "id": "a2",
+      "type": "savings",
+      "label": "Savings",
+      "owner": "p1",
+      "balance": 48000
+    },
+    {
+      "id": "a3",
+      "type": "401k",
+      "label": "Henry 401(k)",
+      "owner": "p2",
+      "balance": 612000
+    },
+    {
+      "id": "a4",
+      "type": "401k",
+      "label": "Grace 401(k)",
+      "owner": "p1",
+      "balance": 284000
+    },
+    {
+      "id": "a5",
+      "type": "ira",
+      "label": "Henry IRA",
+      "owner": "p2",
+      "balance": 155000
+    },
+    {
+      "id": "a6",
+      "type": "brokerage",
+      "label": "Joint brokerage",
+      "owner": "p1",
+      "balance": 130000,
+      "costBasis": 88000
+    }
+  ],
+  "assets": [
+    {
+      "id": "s1",
+      "type": "home",
+      "label": "Home",
+      "value": 420000
+    },
+    {
+      "id": "s2",
+      "type": "vehicle",
+      "label": "Cars",
+      "value": 28000
+    }
+  ],
+  "debts": [
+    {
+      "id": "d1",
+      "type": "mortgage",
+      "label": "Mortgage",
+      "balance": 62000,
+      "rate": 4.0,
+      "payment": 1100,
+      "termMonths": 72
+    }
+  ],
+  "income": [
+    {
+      "id": "i1",
+      "source": "Grace salary",
+      "amount": 72000,
+      "frequency": "yearly",
+      "basis": "gross"
+    },
+    {
+      "id": "i2",
+      "source": "Henry salary",
+      "amount": 88000,
+      "frequency": "yearly",
+      "basis": "gross"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "category": "Mortgage, tax, insurance",
+      "amount": 1650,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e2",
+      "category": "Groceries",
+      "amount": 900,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e3",
+      "category": "Utilities",
+      "amount": 330,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e4",
+      "category": "Health costs",
+      "amount": 700,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e5",
+      "category": "Travel",
+      "amount": 800,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": false
+    },
+    {
+      "id": "e6",
+      "category": "Gifts to grandchildren",
+      "amount": 250,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": false
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "name": "Henry retires",
+      "target": 0,
+      "date": "2027-12-31",
+      "priority": 1
+    }
+  ],
+  "assumptions": {
+    "inflation": 3,
+    "returnPre": 5.5,
+    "returnPost": 4.5,
+    "lifeExpectancy": 95,
+    "wageGrowth": 2.5
+  },
+  "insurance": [],
+  "snapshots": [],
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "stateTaxesSocialSecurity": false,
+  "stateTaxesRetirement": true,
+  "meta": {
+    "title": "Near-retiree couple",
+    "summary": "Grace and Henry, 63 and 66, in Tucson, plan Henry's retirement next year and want to see how long savings last and when RMDs begin.",
+    "lifeStage": "Near retirement"
+  }
+}

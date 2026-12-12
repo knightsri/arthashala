@@ -1,0 +1,31 @@
+{
+  "$comment": "A dollar figure within 'after' characters following, or 'before' characters preceding, any of these terms with no rule token in between fails the content lint.",
+  "terms": [
+    "standard deduction",
+    "additional standard deduction",
+    "contribution limit",
+    "deferral limit",
+    "elective deferral",
+    "catch-up",
+    "wage base",
+    "tax bracket",
+    "income threshold",
+    "phase-out range",
+    "phaseout",
+    "salt cap",
+    "senior deduction",
+    "child tax credit",
+    "credit for other dependents",
+    "kiddie tax",
+    "exemption amount",
+    "ira limit",
+    "415(c)",
+    "compensation limit",
+    "earnings test",
+    "quarter of coverage",
+    "niit threshold",
+    "safe harbor"
+  ],
+  "after": 30,
+  "before": 14
+}

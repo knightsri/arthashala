@@ -1,0 +1,168 @@
+{
+  "id": "case-self-employed",
+  "name": "Malik (case)",
+  "kind": "case",
+  "filingStatus": "hoh",
+  "stateCode": "NM",
+  "stateRate": 3.5,
+  "persons": [
+    {
+      "id": "p1",
+      "label": "Malik",
+      "birthYear": 1989,
+      "employment": "self_employed",
+      "earnedIncome": 78000,
+      "coveredByPlan": false
+    }
+  ],
+  "dependents": [
+    {
+      "id": "k1",
+      "label": "Child 1",
+      "birthYear": 2015,
+      "student": true,
+      "disability": false
+    }
+  ],
+  "accounts": [
+    {
+      "id": "a1",
+      "type": "checking",
+      "label": "Business checking",
+      "owner": "p1",
+      "balance": 6400
+    },
+    {
+      "id": "a2",
+      "type": "savings",
+      "label": "Tax and buffer savings",
+      "owner": "p1",
+      "balance": 15500
+    },
+    {
+      "id": "a3",
+      "type": "ira",
+      "label": "SEP IRA",
+      "owner": "p1",
+      "balance": 54000
+    },
+    {
+      "id": "a4",
+      "type": "roth_ira",
+      "label": "Roth IRA",
+      "owner": "p1",
+      "balance": 21000
+    }
+  ],
+  "assets": [
+    {
+      "id": "s1",
+      "type": "vehicle",
+      "label": "Car",
+      "value": 9000
+    }
+  ],
+  "debts": [
+    {
+      "id": "d1",
+      "type": "credit_card",
+      "label": "Business card",
+      "balance": 3100,
+      "rate": 21.9,
+      "payment": 95
+    },
+    {
+      "id": "d2",
+      "type": "bnpl",
+      "label": "Buy now, pay later (laptop)",
+      "balance": 900,
+      "rate": 0,
+      "payment": 150
+    }
+  ],
+  "income": [
+    {
+      "id": "i1",
+      "source": "Client work (average)",
+      "amount": 6500,
+      "frequency": "monthly",
+      "basis": "gross"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "category": "Rent",
+      "amount": 1400,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e2",
+      "category": "Groceries",
+      "amount": 520,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e3",
+      "category": "Health insurance",
+      "amount": 480,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e4",
+      "category": "Software and equipment",
+      "amount": 210,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e5",
+      "category": "Utilities",
+      "amount": 170,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e6",
+      "category": "Kid activities",
+      "amount": 140,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": false
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "name": "Nine-month buffer",
+      "target": 31000,
+      "date": "2027-12-31",
+      "priority": 1
+    }
+  ],
+  "assumptions": {
+    "inflation": 3,
+    "returnPre": 6,
+    "returnPost": 4.5,
+    "lifeExpectancy": 95,
+    "wageGrowth": 2.5
+  },
+  "insurance": [],
+  "snapshots": [],
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "stateTaxesSocialSecurity": false,
+  "stateTaxesRetirement": true,
+  "meta": {
+    "title": "Self-employed designer",
+    "summary": "Malik, 37, a freelance designer in Albuquerque, has uneven monthly income, pays estimated taxes, and saves in a SEP IRA.",
+    "lifeStage": "Self-employed"
+  }
+}

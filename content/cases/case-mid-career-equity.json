@@ -1,0 +1,169 @@
+{
+  "id": "case-mid-career-equity",
+  "name": "Priya (case)",
+  "kind": "case",
+  "filingStatus": "single",
+  "stateCode": "WA",
+  "stateRate": 0,
+  "persons": [
+    {
+      "id": "p1",
+      "label": "Priya",
+      "birthYear": 1982,
+      "employment": "employee",
+      "earnedIncome": 185000,
+      "coveredByPlan": true
+    }
+  ],
+  "dependents": [],
+  "accounts": [
+    {
+      "id": "a1",
+      "type": "checking",
+      "label": "Checking",
+      "owner": "p1",
+      "balance": 9000
+    },
+    {
+      "id": "a2",
+      "type": "savings",
+      "label": "Savings",
+      "owner": "p1",
+      "balance": 42000
+    },
+    {
+      "id": "a3",
+      "type": "401k",
+      "label": "401(k)",
+      "owner": "p1",
+      "balance": 310000,
+      "contributionRate": 12
+    },
+    {
+      "id": "a4",
+      "type": "roth_ira",
+      "label": "Roth IRA",
+      "owner": "p1",
+      "balance": 38000
+    },
+    {
+      "id": "a5",
+      "type": "brokerage",
+      "label": "Brokerage (vested RSUs)",
+      "owner": "p1",
+      "balance": 96000,
+      "costBasis": 61000
+    }
+  ],
+  "assets": [
+    {
+      "id": "s1",
+      "type": "home",
+      "label": "Condo",
+      "value": 640000
+    }
+  ],
+  "debts": [
+    {
+      "id": "d1",
+      "type": "mortgage",
+      "label": "Mortgage",
+      "balance": 402000,
+      "rate": 3.25,
+      "payment": 2045,
+      "termMonths": 360
+    }
+  ],
+  "income": [
+    {
+      "id": "i1",
+      "source": "Salary",
+      "amount": 185000,
+      "frequency": "yearly",
+      "basis": "gross"
+    },
+    {
+      "id": "i2",
+      "source": "RSU vesting",
+      "amount": 40000,
+      "frequency": "yearly",
+      "basis": "gross"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "category": "Mortgage, HOA, tax",
+      "amount": 3300,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e2",
+      "category": "Groceries",
+      "amount": 650,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e3",
+      "category": "Utilities",
+      "amount": 210,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e4",
+      "category": "Transportation",
+      "amount": 250,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e5",
+      "category": "Travel and dining",
+      "amount": 900,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": false
+    },
+    {
+      "id": "e6",
+      "category": "Parent support",
+      "amount": 500,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "name": "Retire at 60",
+      "target": 0,
+      "date": "2042-06-30",
+      "priority": 1
+    }
+  ],
+  "assumptions": {
+    "inflation": 3,
+    "returnPre": 6,
+    "returnPost": 4.5,
+    "lifeExpectancy": 95,
+    "wageGrowth": 3
+  },
+  "insurance": [],
+  "snapshots": [],
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "stateTaxesSocialSecurity": false,
+  "stateTaxesRetirement": true,
+  "meta": {
+    "title": "Mid-career homeowner with equity pay",
+    "summary": "Priya, 44, a product manager in Seattle, owns a condo, receives restricted stock units, and wants to check her retirement pace.",
+    "lifeStage": "Mid career"
+  }
+}

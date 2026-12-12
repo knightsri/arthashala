@@ -1,0 +1,215 @@
+{
+  "id": "case-young-family",
+  "name": "Amara and Luis (case)",
+  "kind": "case",
+  "filingStatus": "mfj",
+  "stateCode": "NC",
+  "stateRate": 4.0,
+  "persons": [
+    {
+      "id": "p1",
+      "label": "Amara",
+      "birthYear": 1993,
+      "employment": "employee",
+      "earnedIncome": 68000,
+      "coveredByPlan": true
+    },
+    {
+      "id": "p2",
+      "label": "Luis",
+      "birthYear": 1992,
+      "employment": "employee",
+      "earnedIncome": 54000,
+      "coveredByPlan": true
+    }
+  ],
+  "dependents": [
+    {
+      "id": "k1",
+      "label": "Child 1",
+      "birthYear": 2024,
+      "student": false,
+      "disability": false
+    }
+  ],
+  "accounts": [
+    {
+      "id": "a1",
+      "type": "checking",
+      "label": "Joint checking",
+      "owner": "p1",
+      "balance": 5200
+    },
+    {
+      "id": "a2",
+      "type": "savings",
+      "label": "High-yield savings",
+      "owner": "p1",
+      "balance": 14000
+    },
+    {
+      "id": "a3",
+      "type": "401k",
+      "label": "Amara 401(k)",
+      "owner": "p1",
+      "balance": 41000,
+      "contributionRate": 6
+    },
+    {
+      "id": "a4",
+      "type": "403b",
+      "label": "Luis 403(b)",
+      "owner": "p2",
+      "balance": 22000,
+      "contributionRate": 5
+    },
+    {
+      "id": "a5",
+      "type": "529",
+      "label": "529 plan",
+      "owner": "p1",
+      "balance": 3500
+    }
+  ],
+  "assets": [
+    {
+      "id": "s1",
+      "type": "home",
+      "label": "Home",
+      "value": 365000
+    },
+    {
+      "id": "s2",
+      "type": "vehicle",
+      "label": "Minivan",
+      "value": 24000
+    }
+  ],
+  "debts": [
+    {
+      "id": "d1",
+      "type": "mortgage",
+      "label": "Mortgage",
+      "balance": 298000,
+      "rate": 6.1,
+      "payment": 1806,
+      "termMonths": 360
+    },
+    {
+      "id": "d2",
+      "type": "auto",
+      "label": "Minivan loan",
+      "balance": 16500,
+      "rate": 5.4,
+      "payment": 410,
+      "termMonths": 48
+    }
+  ],
+  "income": [
+    {
+      "id": "i1",
+      "source": "Amara salary",
+      "amount": 68000,
+      "frequency": "yearly",
+      "basis": "gross"
+    },
+    {
+      "id": "i2",
+      "source": "Luis salary",
+      "amount": 54000,
+      "frequency": "yearly",
+      "basis": "gross"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "category": "Mortgage, tax and insurance",
+      "amount": 2350,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e2",
+      "category": "Childcare",
+      "amount": 1250,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e3",
+      "category": "Groceries",
+      "amount": 820,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e4",
+      "category": "Utilities",
+      "amount": 290,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e5",
+      "category": "Transportation",
+      "amount": 380,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e6",
+      "category": "Health premiums",
+      "amount": 420,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e7",
+      "category": "Fun and dining",
+      "amount": 350,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": false
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "name": "Six-month emergency fund",
+      "target": 36000,
+      "date": "2028-12-31",
+      "priority": 1
+    },
+    {
+      "id": "g2",
+      "name": "College savings",
+      "target": 60000,
+      "date": "2042-08-01",
+      "priority": 3
+    }
+  ],
+  "assumptions": {
+    "inflation": 3,
+    "returnPre": 6,
+    "returnPost": 4.5,
+    "lifeExpectancy": 95,
+    "wageGrowth": 3
+  },
+  "insurance": [],
+  "snapshots": [],
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "stateTaxesSocialSecurity": false,
+  "stateTaxesRetirement": true,
+  "meta": {
+    "title": "Young family",
+    "summary": "Amara and Luis, both early 30s in Raleigh, have a toddler and a baby on the way, one mortgage, and are weighing childcare costs against saving.",
+    "lifeStage": "Young family"
+  }
+}

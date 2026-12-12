@@ -1,0 +1,2837 @@
+{
+  "$comment": "Shared glossary. Content license: CC BY-SA 4.0.",
+  "terms": [
+    {
+      "id": "401k-plan",
+      "term": "401(k) plan",
+      "aliases": [
+        "401(k)",
+        "401k"
+      ],
+      "definition": "A workplace retirement plan, offered mostly by private employers, that lets workers defer part of their pay into an account.",
+      "related": [
+        "elective-deferral",
+        "employer-match",
+        "403b-plan"
+      ]
+    },
+    {
+      "id": "403b-plan",
+      "term": "403(b) plan",
+      "aliases": [
+        "403(b)",
+        "tax-sheltered annuity plan"
+      ],
+      "definition": "A workplace retirement plan for employees of public schools, certain tax-exempt organizations and some churches.",
+      "related": [
+        "401k-plan",
+        "elective-deferral"
+      ]
+    },
+    {
+      "id": "457b-plan",
+      "term": "457(b) plan",
+      "aliases": [
+        "457(b)",
+        "deferred compensation plan"
+      ],
+      "definition": "A workplace retirement plan offered mostly by state and local governments. Governmental 457(b) plans have their own deferral limit, separate from 401(k) and 403(b) plans.",
+      "related": [
+        "401k-plan",
+        "403b-plan",
+        "elective-deferral"
+      ]
+    },
+    {
+      "id": "fifty-thirty-twenty",
+      "term": "50/30/20 method",
+      "aliases": [
+        "50/30/20",
+        "50-30-20 budget"
+      ],
+      "definition": "A budget convention that splits take-home pay into set shares for needs, wants and savings.",
+      "related": [
+        "needs",
+        "wants",
+        "budget"
+      ]
+    },
+    {
+      "id": "above-the-line-deduction",
+      "term": "Above-the-line deduction",
+      "aliases": [
+        "adjustment to income",
+        "adjustments to income"
+      ],
+      "definition": "A deduction subtracted before AGI is figured, such as a deductible IRA contribution or student loan interest. It lowers AGI.",
+      "related": [
+        "adjusted-gross-income"
+      ]
+    },
+    {
+      "id": "action-plan",
+      "term": "Action plan",
+      "aliases": [],
+      "definition": "A short, ordered list of specific financial steps, each with an amount and a start date.",
+      "related": [
+        "priority-score",
+        "comprehensive-financial-plan"
+      ]
+    },
+    {
+      "id": "adjusted-gross-income",
+      "term": "Adjusted gross income",
+      "aliases": [
+        "AGI"
+      ],
+      "definition": "Gross income minus adjustments to income. Many tax limits and phase-outs are measured against it.",
+      "related": [
+        "gross-income",
+        "modified-adjusted-gross-income",
+        "above-the-line-deduction"
+      ]
+    },
+    {
+      "id": "age-60-63-catch-up",
+      "term": "Age 60 to 63 catch-up",
+      "aliases": [
+        "super catch-up",
+        "enhanced catch-up"
+      ],
+      "definition": "A larger workplace plan catch-up for people who reach age 60, 61, 62 or 63 during the year. It replaces the regular catch-up in those years.",
+      "related": [
+        "catch-up-contribution"
+      ]
+    },
+    {
+      "id": "amortization",
+      "term": "Amortization",
+      "aliases": [
+        "amortizing loan"
+      ],
+      "definition": "Paying off a loan with equal, regular payments that cover interest and principal until the balance reaches zero.",
+      "related": [
+        "amortization-schedule",
+        "principal",
+        "interest"
+      ]
+    },
+    {
+      "id": "amortization-schedule",
+      "term": "Amortization schedule",
+      "aliases": [
+        "payment schedule"
+      ],
+      "definition": "A table showing each loan payment split into interest and principal, and the balance after each one.",
+      "related": [
+        "amortization"
+      ]
+    },
+    {
+      "id": "annual-additions-limit",
+      "term": "Annual additions limit",
+      "aliases": [
+        "415(c) limit",
+        "overall contribution limit"
+      ],
+      "definition": "The cap on total yearly contributions to one person's account in a defined contribution plan, from both employee and employer, not counting catch-ups.",
+      "related": [
+        "elective-deferral",
+        "employer-match"
+      ]
+    },
+    {
+      "id": "apr",
+      "term": "Annual percentage rate (APR)",
+      "aliases": [
+        "APR"
+      ],
+      "definition": "A stated yearly rate that does not include compounding within the year. For loans, it also folds in certain fees, so it shows more of the loan's cost than the interest rate alone.",
+      "related": [
+        "apy",
+        "periodic-rate",
+        "effective-annual-rate"
+      ]
+    },
+    {
+      "id": "apy",
+      "term": "Annual percentage yield (APY)",
+      "aliases": [
+        "APY"
+      ],
+      "definition": "How much a deposit account actually grows in one year, with compounding included. It lets you compare accounts that compound at different frequencies.",
+      "related": [
+        "apr",
+        "effective-annual-rate",
+        "compounding-frequency"
+      ]
+    },
+    {
+      "id": "annual-review",
+      "term": "Annual review",
+      "aliases": [
+        "yearly review"
+      ],
+      "definition": "A once-a-year check of your whole financial plan to update numbers, rules, assumptions and next steps.",
+      "related": [
+        "rebalancing",
+        "beneficiary-designation",
+        "plan-report"
+      ]
+    },
+    {
+      "id": "annuity",
+      "term": "Annuity (payment stream)",
+      "aliases": [
+        "level annuity"
+      ],
+      "definition": "In time value of money math, a series of equal payments made at regular times, such as $300 every month. The same word is also used for an insurance contract, which is a different thing.",
+      "related": [
+        "ordinary-annuity",
+        "annuity-due",
+        "growing-annuity"
+      ]
+    },
+    {
+      "id": "annuity-due",
+      "term": "Annuity due",
+      "aliases": [
+        "payments at the start of each period"
+      ],
+      "definition": "A stream of equal payments made at the start of each period, like rent due on the first. Each payment gets one extra period of growth compared with an ordinary annuity.",
+      "related": [
+        "annuity",
+        "ordinary-annuity"
+      ]
+    },
+    {
+      "id": "arithmetic-average-return",
+      "term": "Arithmetic average return",
+      "aliases": [
+        "simple average return",
+        "average return"
+      ],
+      "definition": "The sum of yearly returns divided by the number of years. Ups and downs make it higher than the compound growth rate.",
+      "related": [
+        "compound-annual-growth-rate"
+      ]
+    },
+    {
+      "id": "asset",
+      "term": "Asset",
+      "aliases": [
+        "assets"
+      ],
+      "definition": "Anything you own that has money value, such as cash, investments, a car or a home.",
+      "related": [
+        "liability",
+        "liquid-asset",
+        "balance-sheet"
+      ]
+    },
+    {
+      "id": "asset-allocation",
+      "term": "Asset allocation",
+      "aliases": [
+        "investment mix"
+      ],
+      "definition": "How your investments are divided among types such as stocks, bonds and cash.",
+      "related": [
+        "rebalancing"
+      ]
+    },
+    {
+      "id": "assets-under-management",
+      "term": "Assets under management (AUM) fee",
+      "aliases": [
+        "AUM",
+        "AUM fee",
+        "assets under management"
+      ],
+      "definition": "A way of paying a professional a yearly percent of the money they manage for you, such as 1%. The fee in dollars rises as the account grows.",
+      "related": [
+        "fee-only",
+        "flat-fee",
+        "commission"
+      ]
+    },
+    {
+      "id": "assumption",
+      "term": "Assumption",
+      "aliases": [
+        "planning assumption",
+        "assumptions"
+      ],
+      "definition": "An educated guess about the future used in a plan, such as a rate of return, an inflation rate or a raise. Assumptions should be written down so they can be checked later.",
+      "related": [
+        "planning-process",
+        "rate-of-return"
+      ]
+    },
+    {
+      "id": "autopay",
+      "term": "Autopay",
+      "aliases": [
+        "automatic payment"
+      ],
+      "definition": "A setting that pulls a payment from your bank account or card on the due date without you acting.",
+      "related": [
+        "overdraft"
+      ]
+    },
+    {
+      "id": "backdoor-roth",
+      "term": "Backdoor Roth",
+      "aliases": [
+        "backdoor Roth IRA"
+      ],
+      "definition": "An informal name for making a nondeductible traditional IRA contribution and then converting it to a Roth IRA.",
+      "related": [
+        "nondeductible-ira-contribution",
+        "roth-conversion",
+        "pro-rata-rule"
+      ]
+    },
+    {
+      "id": "balance-sheet",
+      "term": "Balance sheet",
+      "aliases": [
+        "personal balance sheet",
+        "net worth statement"
+      ],
+      "definition": "A list of everything you own and everything you owe on one date. The difference between the two is your net worth.",
+      "related": [
+        "asset",
+        "liability",
+        "net-worth"
+      ]
+    },
+    {
+      "id": "balance-transfer",
+      "term": "Balance transfer",
+      "aliases": [],
+      "definition": "Moving debt from one credit card to another, often to get a lower promotional rate.",
+      "related": [
+        "balance-transfer-fee",
+        "promotional-rate"
+      ]
+    },
+    {
+      "id": "balance-transfer-fee",
+      "term": "Balance transfer fee",
+      "aliases": [
+        "transfer fee"
+      ],
+      "definition": "A fee, usually a percentage of the amount moved, added to the balance when you transfer debt to another card.",
+      "related": [
+        "balance-transfer"
+      ]
+    },
+    {
+      "id": "baseline-budget",
+      "term": "Baseline budget",
+      "aliases": [
+        "bare-bones budget"
+      ],
+      "definition": "A list of must-pay costs that need to be covered every month, even in a lean month.",
+      "related": [
+        "irregular-income",
+        "essential-expenses"
+      ]
+    },
+    {
+      "id": "benchmark",
+      "term": "Benchmark",
+      "aliases": [
+        "benchmarks",
+        "rule of thumb"
+      ],
+      "definition": "A common reference point used to judge a ratio. Personal finance benchmarks are conventions, not laws.",
+      "related": [
+        "financial-ratio"
+      ]
+    },
+    {
+      "id": "beneficiary-designation",
+      "term": "Beneficiary designation",
+      "aliases": [
+        "beneficiary form"
+      ],
+      "definition": "A form naming who receives an account or insurance policy at your death. It usually controls over a will.",
+      "related": [
+        "annual-review"
+      ]
+    },
+    {
+      "id": "bnpl-stacking",
+      "term": "BNPL stacking",
+      "aliases": [
+        "loan stacking"
+      ],
+      "definition": "Having several buy now, pay later plans open at the same time, often with different lenders.",
+      "related": [
+        "buy-now-pay-later"
+      ]
+    },
+    {
+      "id": "break-even-point",
+      "term": "Break-even point",
+      "aliases": [
+        "break-even"
+      ],
+      "definition": "The number of months it takes for savings from a change, such as a refinance, to repay its upfront costs.",
+      "related": [
+        "refinance",
+        "closing-costs"
+      ]
+    },
+    {
+      "id": "budget",
+      "term": "Budget",
+      "aliases": [
+        "spending plan"
+      ],
+      "definition": "A plan for how you will use your money before you spend it.",
+      "related": [
+        "zero-based-budget",
+        "fifty-thirty-twenty",
+        "pay-yourself-first"
+      ]
+    },
+    {
+      "id": "buy-now-pay-later",
+      "term": "Buy now, pay later",
+      "aliases": [
+        "BNPL",
+        "pay in four",
+        "pay-in-4"
+      ],
+      "definition": "A loan that splits a purchase into a few scheduled payments, often with the first one at checkout.",
+      "related": [
+        "bnpl-stacking",
+        "installment"
+      ]
+    },
+    {
+      "id": "capital-gain",
+      "term": "Capital gain",
+      "aliases": [
+        "capital loss"
+      ],
+      "definition": "The profit from selling an asset such as stock or property for more than its cost basis. A sale for less creates a capital loss.",
+      "related": [
+        "cost-basis",
+        "holding-period",
+        "long-term-capital-gain"
+      ]
+    },
+    {
+      "id": "car-loan-interest-deduction",
+      "term": "Car loan interest deduction",
+      "aliases": [
+        "qualified passenger vehicle loan interest"
+      ],
+      "definition": "A temporary deduction for interest on a loan taken after 2024 for a new, U.S.-assembled personal-use vehicle, up to a cap.",
+      "related": [
+        "phase-out",
+        "sunset"
+      ]
+    },
+    {
+      "id": "cash-flow",
+      "term": "Cash flow",
+      "aliases": [
+        "monthly cash flow"
+      ],
+      "definition": "Money moving in or out over a period or at a point in time. Positive monthly cash flow means more comes in than goes out.",
+      "related": [
+        "net-worth",
+        "net-present-value"
+      ]
+    },
+    {
+      "id": "cash-flow-statement",
+      "term": "Cash flow statement",
+      "aliases": [
+        "income and expense statement"
+      ],
+      "definition": "A record of money coming in and going out over a period, usually one month.",
+      "related": [
+        "net-cash-flow",
+        "budget"
+      ]
+    },
+    {
+      "id": "cash-out-refinance",
+      "term": "Cash-out refinance",
+      "aliases": [
+        "cash out refi"
+      ],
+      "definition": "Replacing a mortgage with a larger one and taking the difference in cash.",
+      "related": [
+        "refinance",
+        "home-equity"
+      ]
+    },
+    {
+      "id": "catch-up-contribution",
+      "term": "Catch-up contribution",
+      "aliases": [
+        "catch-up"
+      ],
+      "definition": "An extra amount, above the regular limit, that people age 50 and older may contribute to a retirement account.",
+      "related": [
+        "age-60-63-catch-up",
+        "elective-deferral",
+        "roth-catch-up-rule"
+      ]
+    },
+    {
+      "id": "cease-communication-request",
+      "term": "Cease communication request",
+      "aliases": [
+        "stop contact letter"
+      ],
+      "definition": "A written request telling a debt collector to stop contacting you. It does not erase the debt.",
+      "related": [
+        "debt-collector",
+        "fdcpa"
+      ]
+    },
+    {
+      "id": "child-tax-credit",
+      "term": "Child tax credit",
+      "aliases": [
+        "CTC",
+        "additional child tax credit"
+      ],
+      "definition": "A credit for each qualifying child under 17. Part of it can be refundable, and it phases out at higher incomes.",
+      "related": [
+        "credit-for-other-dependents",
+        "refundable-credit",
+        "dependent"
+      ]
+    },
+    {
+      "id": "closing-costs",
+      "term": "Closing costs",
+      "aliases": [],
+      "definition": "Fees paid to get a mortgage or refinance, such as appraisal, title and lender charges.",
+      "related": [
+        "refinance",
+        "break-even-point"
+      ]
+    },
+    {
+      "id": "commission",
+      "term": "Commission",
+      "aliases": [
+        "commissions",
+        "commission-based"
+      ],
+      "definition": "Pay a professional receives from the company whose product you buy. You may not get a separate bill, because the cost is built into the product.",
+      "related": [
+        "fee-only",
+        "conflict-of-interest",
+        "assets-under-management"
+      ]
+    },
+    {
+      "id": "compound-annual-growth-rate",
+      "term": "Compound annual growth rate",
+      "aliases": [
+        "CAGR",
+        "geometric average return"
+      ],
+      "definition": "The steady yearly rate that would turn a starting balance into an ending balance over a period.",
+      "related": [
+        "arithmetic-average-return"
+      ]
+    },
+    {
+      "id": "compound-interest",
+      "term": "Compound interest",
+      "aliases": [
+        "compounding",
+        "interest on interest"
+      ],
+      "definition": "Interest earned on both the original amount and on interest already added. Over long periods it makes growth speed up.",
+      "related": [
+        "simple-interest",
+        "future-value",
+        "compounding-frequency"
+      ]
+    },
+    {
+      "id": "compounding-frequency",
+      "term": "Compounding frequency",
+      "aliases": [
+        "compounding period",
+        "compounded monthly",
+        "compounded daily"
+      ],
+      "definition": "How often interest is added to a balance, such as yearly, quarterly, monthly or daily. More frequent compounding gives slightly more growth at the same stated rate.",
+      "related": [
+        "compound-interest",
+        "periodic-rate",
+        "apy"
+      ]
+    },
+    {
+      "id": "comprehensive-financial-plan",
+      "term": "Comprehensive financial plan",
+      "aliases": [
+        "financial plan"
+      ],
+      "definition": "A single picture of your goals, current finances and the steps linking them, covering cash flow, debt, protection, taxes, retirement and other goals.",
+      "related": [
+        "plan-report",
+        "assumption",
+        "action-plan"
+      ]
+    },
+    {
+      "id": "conflict-of-interest",
+      "term": "Conflict of interest",
+      "aliases": [
+        "conflicts of interest"
+      ],
+      "definition": "A situation where a professional earns more if you choose one option over another. Conflicts should be avoided or clearly disclosed.",
+      "related": [
+        "fiduciary",
+        "commission",
+        "form-crs"
+      ]
+    },
+    {
+      "id": "consumer-price-index",
+      "term": "Consumer Price Index (CPI)",
+      "aliases": [
+        "CPI"
+      ],
+      "definition": "A measure of price changes for a large basket of goods and services, published monthly by the Bureau of Labor Statistics. Its yearly change is the most quoted inflation rate.",
+      "related": [
+        "inflation",
+        "purchasing-power"
+      ]
+    },
+    {
+      "id": "cost-basis",
+      "term": "Cost basis",
+      "aliases": [
+        "basis"
+      ],
+      "definition": "What you paid for an asset, plus certain costs, used to figure your gain or loss when you sell.",
+      "related": [
+        "capital-gain"
+      ]
+    },
+    {
+      "id": "cost-of-living-adjustment",
+      "term": "Cost-of-living adjustment",
+      "aliases": [
+        "COLA"
+      ],
+      "definition": "A periodic increase in a payment, such as Social Security benefits, meant to keep up with rising prices.",
+      "related": [
+        "purchasing-power",
+        "lifetime-income"
+      ]
+    },
+    {
+      "id": "credit-for-other-dependents",
+      "term": "Credit for other dependents",
+      "aliases": [
+        "ODC",
+        "other dependent credit"
+      ],
+      "definition": "A nonrefundable credit for dependents who do not qualify for the child tax credit, such as older children or a supported parent.",
+      "related": [
+        "child-tax-credit",
+        "dependent"
+      ]
+    },
+    {
+      "id": "csv-file",
+      "term": "CSV file",
+      "aliases": [
+        "CSV",
+        "comma-separated values"
+      ],
+      "definition": "A plain spreadsheet file with one row per record. Many banks let you download transactions in this format.",
+      "related": [
+        "cash-flow-statement"
+      ]
+    },
+    {
+      "id": "current-liability",
+      "term": "Current liability",
+      "aliases": [
+        "current liabilities",
+        "short-term debt"
+      ],
+      "definition": "A debt or bill due soon, usually within the next year, such as a credit card balance.",
+      "related": [
+        "liability",
+        "current-ratio"
+      ]
+    },
+    {
+      "id": "current-ratio",
+      "term": "Current ratio",
+      "aliases": [
+        "liquidity ratio"
+      ],
+      "definition": "Liquid assets divided by current liabilities. Above 1 means cash on hand could pay bills due soon.",
+      "related": [
+        "liquid-asset",
+        "current-liability"
+      ]
+    },
+    {
+      "id": "custodial-account",
+      "term": "Custodial account",
+      "aliases": [
+        "UTMA account",
+        "UGMA account"
+      ],
+      "definition": "An account that holds assets owned by a child and managed by an adult until the child reaches an age set by state law.",
+      "related": [
+        "kiddie-tax",
+        "unearned-income"
+      ]
+    },
+    {
+      "id": "debt-avalanche",
+      "term": "Debt avalanche",
+      "aliases": [
+        "avalanche method"
+      ],
+      "definition": "A payoff method that puts extra money on the debt with the highest interest rate first.",
+      "related": [
+        "debt-snowball",
+        "rollover-payment"
+      ]
+    },
+    {
+      "id": "debt-collector",
+      "term": "Debt collector",
+      "aliases": [
+        "collection agency",
+        "collector",
+        "debt buyer"
+      ],
+      "definition": "A company that collects debts owed to someone else, or that bought old debts to collect them.",
+      "related": [
+        "fdcpa",
+        "regulation-f"
+      ]
+    },
+    {
+      "id": "debt-consolidation",
+      "term": "Debt consolidation",
+      "aliases": [
+        "consolidation loan"
+      ],
+      "definition": "Combining several debts into one new loan, usually with one fixed payment.",
+      "related": [
+        "origination-fee",
+        "balance-transfer"
+      ]
+    },
+    {
+      "id": "debt-snowball",
+      "term": "Debt snowball",
+      "aliases": [
+        "snowball method"
+      ],
+      "definition": "A payoff method that puts extra money on the smallest balance first.",
+      "related": [
+        "debt-avalanche",
+        "rollover-payment"
+      ]
+    },
+    {
+      "id": "debt-verification",
+      "term": "Debt verification",
+      "aliases": [
+        "verification"
+      ],
+      "definition": "Proof of a debt that a collector must send after a timely written dispute, before it resumes collecting.",
+      "related": [
+        "validation-notice"
+      ]
+    },
+    {
+      "id": "debt-to-income-ratio",
+      "term": "Debt-to-income ratio",
+      "aliases": [
+        "DTI",
+        "back-end ratio",
+        "debt to income"
+      ],
+      "definition": "All required monthly debt payments, including housing debt, divided by gross monthly income.",
+      "related": [
+        "housing-ratio",
+        "gross-income"
+      ]
+    },
+    {
+      "id": "deferred-interest",
+      "term": "Deferred interest",
+      "aliases": [
+        "no interest if paid in full"
+      ],
+      "definition": "A promotion where interest builds up in the background and can all be charged if the balance is not paid in full by the deadline.",
+      "related": [
+        "promotional-rate"
+      ]
+    },
+    {
+      "id": "deficit",
+      "term": "Deficit",
+      "aliases": [
+        "cash flow deficit",
+        "shortfall"
+      ],
+      "definition": "Spending more than comes in over a period. The gap is covered by savings or new debt.",
+      "related": [
+        "net-cash-flow",
+        "surplus"
+      ]
+    },
+    {
+      "id": "dependent",
+      "term": "Dependent",
+      "aliases": [],
+      "definition": "A qualifying child or qualifying relative whom you support and claim on your return. Dependents can make you eligible for certain credits and filing statuses.",
+      "related": [
+        "child-tax-credit",
+        "credit-for-other-dependents",
+        "head-of-household"
+      ]
+    },
+    {
+      "id": "deposit-insurance",
+      "term": "Deposit insurance",
+      "aliases": [
+        "FDIC insurance",
+        "NCUA insurance"
+      ],
+      "definition": "Government-backed protection for money in insured bank and credit union accounts, up to a legal limit, if the institution fails.",
+      "related": [
+        "emergency-fund"
+      ]
+    },
+    {
+      "id": "designated-roth-account",
+      "term": "Designated Roth account",
+      "aliases": [
+        "Roth 401(k)",
+        "Roth 403(b)",
+        "Roth 457(b)"
+      ],
+      "definition": "The Roth part of a workplace plan. Contributions are made after tax, and qualified withdrawals are tax-free.",
+      "related": [
+        "elective-deferral",
+        "roth-catch-up-rule"
+      ]
+    },
+    {
+      "id": "deterministic-projection",
+      "term": "Deterministic projection",
+      "aliases": [
+        "single-path projection",
+        "straight-line projection"
+      ],
+      "definition": "A projection that uses one fixed return and one fixed inflation rate for every year, producing a single result.",
+      "related": [
+        "monte-carlo-simulation",
+        "sequence-of-returns-risk"
+      ]
+    },
+    {
+      "id": "discount-rate",
+      "term": "Discount rate",
+      "aliases": [
+        "discounting"
+      ],
+      "definition": "The yearly rate used to shrink future money into today's dollars. It is often the return you could earn on your next-best use of the money.",
+      "related": [
+        "present-value",
+        "net-present-value",
+        "hurdle-rate"
+      ]
+    },
+    {
+      "id": "distribution-period",
+      "term": "Distribution period",
+      "aliases": [
+        "life expectancy factor",
+        "divisor"
+      ],
+      "definition": "The number from an IRS life expectancy table that you divide your prior year-end balance by to find your RMD.",
+      "related": [
+        "uniform-lifetime-table",
+        "required-minimum-distribution"
+      ]
+    },
+    {
+      "id": "doubling-time",
+      "term": "Doubling time",
+      "aliases": [
+        "time to double"
+      ],
+      "definition": "How long it takes an amount to double at a steady growth rate.",
+      "related": [
+        "rule-of-72",
+        "compound-interest"
+      ]
+    },
+    {
+      "id": "draw-period",
+      "term": "Draw period",
+      "aliases": [],
+      "definition": "The stage of a HELOC when you can borrow. Minimum payments may cover only interest.",
+      "related": [
+        "heloc",
+        "repayment-period"
+      ]
+    },
+    {
+      "id": "earned-income",
+      "term": "Earned income",
+      "aliases": [],
+      "definition": "Pay for work, such as wages, salaries, tips and self-employment income.",
+      "related": [
+        "unearned-income"
+      ]
+    },
+    {
+      "id": "effective-annual-rate",
+      "term": "Effective annual rate",
+      "aliases": [
+        "EAR",
+        "effective yearly rate",
+        "effective rate"
+      ],
+      "definition": "The yearly rate that, compounded once a year, gives the same result as a stated rate compounded more often. For deposit accounts it is shown as APY.",
+      "related": [
+        "apy",
+        "apr",
+        "compounding-frequency"
+      ]
+    },
+    {
+      "id": "effective-tax-rate",
+      "term": "Effective tax rate",
+      "aliases": [
+        "average tax rate"
+      ],
+      "definition": "Your total tax divided by your income. It is an average across all your dollars and is usually lower than your marginal rate.",
+      "related": [
+        "marginal-tax-rate"
+      ]
+    },
+    {
+      "id": "elective-deferral",
+      "term": "Elective deferral",
+      "aliases": [
+        "salary deferral",
+        "employee deferral"
+      ],
+      "definition": "The part of your pay you choose to put into a workplace retirement plan, either pre-tax or as Roth.",
+      "related": [
+        "401k-plan",
+        "catch-up-contribution",
+        "designated-roth-account"
+      ]
+    },
+    {
+      "id": "emergency-fund",
+      "term": "Emergency fund",
+      "aliases": [
+        "rainy day fund",
+        "emergency savings"
+      ],
+      "definition": "Cash set aside only for true surprises, such as a job loss, medical bill or urgent repair.",
+      "related": [
+        "sinking-fund",
+        "essential-expenses",
+        "emergency-fund-ratio"
+      ]
+    },
+    {
+      "id": "emergency-fund-ratio",
+      "term": "Emergency fund ratio",
+      "aliases": [
+        "months of expenses"
+      ],
+      "definition": "Liquid assets divided by monthly expenses. It shows how many months your cash could cover.",
+      "related": [
+        "emergency-fund",
+        "liquid-asset"
+      ]
+    },
+    {
+      "id": "employer-match",
+      "term": "Employer match",
+      "aliases": [
+        "matching contribution"
+      ],
+      "definition": "Money an employer adds to your plan account based on how much you defer.",
+      "related": [
+        "vesting",
+        "annual-additions-limit"
+      ]
+    },
+    {
+      "id": "essential-expenses",
+      "term": "Essential expenses",
+      "aliases": [
+        "essentials"
+      ],
+      "definition": "The costs you would keep paying in a crisis: housing, food, utilities, insurance, transportation and minimum debt payments.",
+      "related": [
+        "emergency-fund",
+        "baseline-budget"
+      ]
+    },
+    {
+      "id": "estimated-tax",
+      "term": "Estimated tax",
+      "aliases": [
+        "estimated payments",
+        "quarterly taxes"
+      ],
+      "definition": "Tax payments made directly to the IRS during the year on income without enough withholding.",
+      "related": [
+        "withholding",
+        "underpayment-penalty"
+      ]
+    },
+    {
+      "id": "estimated-taxes",
+      "term": "Estimated taxes",
+      "aliases": [
+        "estimated tax payments",
+        "quarterly taxes"
+      ],
+      "definition": "Tax payments sent during the year by people whose income has little or no tax withheld, such as the self-employed.",
+      "related": [
+        "irregular-income"
+      ]
+    },
+    {
+      "id": "expense-method",
+      "term": "Expense method",
+      "aliases": [
+        "expense approach",
+        "bottom-up method"
+      ],
+      "definition": "A way to set a retirement spending target by listing today's costs and adjusting each one for retirement.",
+      "related": [
+        "replacement-ratio",
+        "retirement-needs-analysis"
+      ]
+    },
+    {
+      "id": "fdcpa",
+      "term": "Fair Debt Collection Practices Act",
+      "aliases": [
+        "FDCPA"
+      ],
+      "definition": "A federal law that limits what third-party debt collectors can say and do when collecting consumer debts.",
+      "related": [
+        "regulation-f",
+        "debt-collector"
+      ]
+    },
+    {
+      "id": "fee-only",
+      "term": "Fee-only",
+      "aliases": [
+        "fee-only advisor",
+        "fee-only planner"
+      ],
+      "definition": "A pay setup where a professional is paid only by clients and takes no commissions from selling products. It is different from fee-based, which can mix fees and commissions.",
+      "related": [
+        "commission",
+        "flat-fee",
+        "assets-under-management"
+      ]
+    },
+    {
+      "id": "fica-wages",
+      "term": "FICA wages",
+      "aliases": [
+        "Social Security wages",
+        "box 3 wages"
+      ],
+      "definition": "Pay that is subject to Social Security tax, shown in box 3 of Form W-2.",
+      "related": [
+        "roth-catch-up-rule"
+      ]
+    },
+    {
+      "id": "fiduciary",
+      "term": "Fiduciary",
+      "aliases": [
+        "fiduciary duty",
+        "fiduciary standard"
+      ],
+      "definition": "A person who must put your interests ahead of their own, with a duty of care and a duty of loyalty. Registered investment advisers owe this duty to their clients.",
+      "related": [
+        "suitability-standard",
+        "regulation-best-interest",
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "filing-status",
+      "term": "Filing status",
+      "aliases": [],
+      "definition": "The category the tax law places you in, based on marital status and household, that sets your standard deduction, bracket ranges and many limits.",
+      "related": [
+        "married-filing-jointly",
+        "head-of-household",
+        "standard-deduction"
+      ]
+    },
+    {
+      "id": "financial-goal",
+      "term": "Financial goal",
+      "aliases": [
+        "money goal"
+      ],
+      "definition": "Something you want your money to do, with a dollar amount and a target date.",
+      "related": [
+        "smart-goal",
+        "time-horizon",
+        "financial-planning"
+      ]
+    },
+    {
+      "id": "financial-planning",
+      "term": "Financial planning",
+      "aliases": [
+        "financial plan"
+      ],
+      "definition": "The ongoing process of matching your money to the life you want: gathering facts, setting goals, choosing steps, acting and checking in.",
+      "related": [
+        "planning-process",
+        "financial-goal"
+      ]
+    },
+    {
+      "id": "planning-process",
+      "term": "Financial planning process",
+      "aliases": [
+        "planning process",
+        "seven-step process"
+      ],
+      "definition": "A fixed series of steps for building and keeping a financial plan, from understanding the situation through monitoring and updating.",
+      "related": [
+        "financial-planning",
+        "implementation",
+        "plan-monitoring"
+      ]
+    },
+    {
+      "id": "financial-professional",
+      "term": "Financial professional",
+      "aliases": [
+        "financial advisor",
+        "adviser"
+      ],
+      "definition": "Anyone paid to give financial advice or services, such as a planner, investment adviser, broker, tax preparer, attorney or insurance agent.",
+      "related": [
+        "fiduciary",
+        "regulation-best-interest",
+        "form-crs"
+      ]
+    },
+    {
+      "id": "financial-ratio",
+      "term": "Financial ratio",
+      "aliases": [
+        "ratio",
+        "ratios"
+      ],
+      "definition": "One money number divided by another to show how they relate, such as debt payments compared with income.",
+      "related": [
+        "benchmark"
+      ]
+    },
+    {
+      "id": "fixed-expense",
+      "term": "Fixed expense",
+      "aliases": [
+        "fixed expenses",
+        "fixed cost"
+      ],
+      "definition": "A cost that is the same each month, such as rent or a loan payment.",
+      "related": [
+        "variable-expense",
+        "cash-flow-statement"
+      ]
+    },
+    {
+      "id": "flat-fee",
+      "term": "Flat fee",
+      "aliases": [
+        "retainer",
+        "flat-fee planning"
+      ],
+      "definition": "A set price for advice, charged per year or per project, no matter how much money you have.",
+      "related": [
+        "fee-only",
+        "assets-under-management"
+      ]
+    },
+    {
+      "id": "form-adv",
+      "term": "Form ADV",
+      "aliases": [
+        "ADV",
+        "Form ADV Part 2",
+        "adviser brochure"
+      ],
+      "definition": "The registration filing an investment adviser makes with the SEC or a state. Part 2 is a brochure describing services, fees, conflicts and disciplinary history.",
+      "related": [
+        "form-crs",
+        "fiduciary"
+      ]
+    },
+    {
+      "id": "form-crs",
+      "term": "Form CRS",
+      "aliases": [
+        "client relationship summary",
+        "relationship summary",
+        "CRS"
+      ],
+      "definition": "A short summary that brokers and investment advisers must give everyday investors. It explains services, fees and conflicts in plain words.",
+      "related": [
+        "form-adv",
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "form-w-4",
+      "term": "Form W-4",
+      "aliases": [
+        "W-4",
+        "Employee's Withholding Certificate"
+      ],
+      "definition": "The form you give your employer to tell it how much federal income tax to withhold from your pay.",
+      "related": [
+        "withholding"
+      ]
+    },
+    {
+      "id": "future-value",
+      "term": "Future value",
+      "aliases": [
+        "FV"
+      ],
+      "definition": "What a sum of money, or a series of payments, will grow to by a later date at a set rate of return.",
+      "related": [
+        "present-value",
+        "compound-interest",
+        "time-value-of-money"
+      ]
+    },
+    {
+      "id": "gross-income",
+      "term": "Gross income",
+      "aliases": [
+        "gross pay",
+        "pre-tax income"
+      ],
+      "definition": "Income before taxes and payroll deductions are taken out.",
+      "related": [
+        "take-home-pay"
+      ]
+    },
+    {
+      "id": "growing-annuity",
+      "term": "Growing annuity",
+      "aliases": [
+        "graduated payments",
+        "rising payments"
+      ],
+      "definition": "A stream of payments where each one rises by a set percent over the one before, such as raising your savings 3% each year.",
+      "related": [
+        "annuity",
+        "ordinary-annuity"
+      ]
+    },
+    {
+      "id": "head-of-household",
+      "term": "Head of household",
+      "aliases": [
+        "HOH"
+      ],
+      "definition": "A filing status for an unmarried person who pays more than half the cost of keeping up a home for a qualifying person, such as a child.",
+      "related": [
+        "filing-status",
+        "dependent"
+      ]
+    },
+    {
+      "id": "heloc",
+      "term": "HELOC",
+      "aliases": [
+        "home equity line of credit"
+      ],
+      "definition": "A line of credit secured by your home that you can borrow from as needed, usually at a variable rate.",
+      "related": [
+        "home-equity",
+        "draw-period",
+        "repayment-period"
+      ]
+    },
+    {
+      "id": "high-interest-debt",
+      "term": "High-interest debt",
+      "aliases": [],
+      "definition": "Debt, such as most credit card balances, with an interest rate far above what savings typically earn.",
+      "related": [
+        "action-plan",
+        "opportunity-cost"
+      ]
+    },
+    {
+      "id": "holding-account",
+      "term": "Holding account",
+      "aliases": [
+        "income buffer account"
+      ],
+      "definition": "A separate account where all income lands first, so you can pay yourself the same amount each month.",
+      "related": [
+        "income-smoothing",
+        "irregular-income"
+      ]
+    },
+    {
+      "id": "holding-period",
+      "term": "Holding period",
+      "aliases": [],
+      "definition": "How long you owned an asset before selling it. It decides whether a gain is short-term or long-term.",
+      "related": [
+        "short-term-capital-gain",
+        "long-term-capital-gain"
+      ]
+    },
+    {
+      "id": "home-equity",
+      "term": "Home equity",
+      "aliases": [
+        "equity"
+      ],
+      "definition": "Your home's market value minus what you owe on it.",
+      "related": [
+        "heloc",
+        "cash-out-refinance"
+      ]
+    },
+    {
+      "id": "housing-ratio",
+      "term": "Housing ratio",
+      "aliases": [
+        "front-end ratio",
+        "housing cost ratio"
+      ],
+      "definition": "Monthly housing cost divided by gross monthly income.",
+      "related": [
+        "debt-to-income-ratio",
+        "gross-income"
+      ]
+    },
+    {
+      "id": "hurdle-rate",
+      "term": "Hurdle rate",
+      "aliases": [
+        "required return",
+        "minimum acceptable return"
+      ],
+      "definition": "The lowest return a choice must earn to be worth doing. It is often used as the discount rate in an NPV calculation.",
+      "related": [
+        "discount-rate",
+        "internal-rate-of-return",
+        "net-present-value"
+      ]
+    },
+    {
+      "id": "implementation",
+      "term": "Implementation",
+      "aliases": [
+        "putting the plan in place"
+      ],
+      "definition": "The step in planning where you take action, such as opening an account or setting up an automatic transfer.",
+      "related": [
+        "planning-process",
+        "plan-monitoring"
+      ]
+    },
+    {
+      "id": "income-smoothing",
+      "term": "Income smoothing",
+      "aliases": [],
+      "definition": "Turning uneven income into a steady monthly amount by saving in good months and drawing down in lean ones.",
+      "related": [
+        "holding-account",
+        "irregular-income"
+      ]
+    },
+    {
+      "id": "individual-retirement-account",
+      "term": "Individual retirement account",
+      "aliases": [
+        "IRA"
+      ],
+      "definition": "A tax-favored retirement account you open yourself rather than through an employer.",
+      "related": [
+        "traditional-ira",
+        "roth-ira"
+      ]
+    },
+    {
+      "id": "inflation",
+      "term": "Inflation",
+      "aliases": [
+        "price inflation",
+        "inflation rate"
+      ],
+      "definition": "The general rise in prices over time. As prices rise, each dollar buys less.",
+      "related": [
+        "purchasing-power",
+        "consumer-price-index",
+        "real-return"
+      ]
+    },
+    {
+      "id": "installment",
+      "term": "Installment",
+      "aliases": [
+        "installments"
+      ],
+      "definition": "One scheduled payment in a series that repays a purchase or loan.",
+      "related": [
+        "buy-now-pay-later",
+        "amortization"
+      ]
+    },
+    {
+      "id": "interest",
+      "term": "Interest",
+      "aliases": [
+        "interest charges"
+      ],
+      "definition": "What a lender charges you for borrowing money, usually figured as a percentage of the balance.",
+      "related": [
+        "principal",
+        "apr"
+      ]
+    },
+    {
+      "id": "internal-rate-of-return",
+      "term": "Internal rate of return (IRR)",
+      "aliases": [
+        "IRR"
+      ],
+      "definition": "The discount rate that makes a series of cash flows have a net present value of zero. It acts like the yearly return a choice earns on its own.",
+      "related": [
+        "net-present-value",
+        "discount-rate",
+        "hurdle-rate"
+      ]
+    },
+    {
+      "id": "ira-basis",
+      "term": "IRA basis",
+      "aliases": [
+        "basis",
+        "after-tax basis"
+      ],
+      "definition": "The after-tax money in your traditional IRAs that will not be taxed again when it comes out.",
+      "related": [
+        "nondeductible-ira-contribution",
+        "pro-rata-rule"
+      ]
+    },
+    {
+      "id": "irregular-expense",
+      "term": "Irregular expense",
+      "aliases": [
+        "irregular expenses",
+        "non-monthly expense"
+      ],
+      "definition": "A cost that does not come every month but can be predicted, such as a yearly fee.",
+      "related": [
+        "sinking-fund"
+      ]
+    },
+    {
+      "id": "irregular-income",
+      "term": "Irregular income",
+      "aliases": [
+        "variable income",
+        "uneven income"
+      ],
+      "definition": "Pay that changes from month to month, common with freelance, gig, commission and seasonal work.",
+      "related": [
+        "baseline-budget",
+        "holding-account",
+        "income-smoothing"
+      ]
+    },
+    {
+      "id": "itemization-date",
+      "term": "Itemization date",
+      "aliases": [],
+      "definition": "A reference date, such as the last statement date, from which a validation notice breaks down interest, fees, payments and credits.",
+      "related": [
+        "validation-notice"
+      ]
+    },
+    {
+      "id": "itemized-deductions",
+      "term": "Itemized deductions",
+      "aliases": [
+        "itemizing",
+        "Schedule A deductions"
+      ],
+      "definition": "Specific expenses, such as state and local taxes, mortgage interest and charitable gifts, that you can list and subtract instead of taking the standard deduction.",
+      "related": [
+        "standard-deduction",
+        "salt-cap"
+      ]
+    },
+    {
+      "id": "kiddie-tax",
+      "term": "Kiddie tax",
+      "aliases": [],
+      "definition": "A rule that taxes a child's unearned income above a threshold at the parent's marginal rate.",
+      "related": [
+        "unearned-income",
+        "net-unearned-income"
+      ]
+    },
+    {
+      "id": "liability",
+      "term": "Liability",
+      "aliases": [
+        "liabilities",
+        "debt"
+      ],
+      "definition": "Money you owe to someone else, such as a loan balance or an unpaid bill.",
+      "related": [
+        "asset",
+        "current-liability",
+        "long-term-liability"
+      ]
+    },
+    {
+      "id": "life-expectancy",
+      "term": "Life expectancy",
+      "aliases": [],
+      "definition": "The average number of years people of a given age and sex are expected to live. About half of people live longer than the average.",
+      "related": [
+        "longevity-risk",
+        "planning-horizon"
+      ]
+    },
+    {
+      "id": "lifetime-income",
+      "term": "Lifetime income",
+      "aliases": [
+        "guaranteed lifetime income"
+      ],
+      "definition": "Income that continues for as long as you live, such as Social Security retirement benefits or a pension paid for life.",
+      "related": [
+        "longevity-risk",
+        "cost-of-living-adjustment"
+      ]
+    },
+    {
+      "id": "liquid-asset",
+      "term": "Liquid asset",
+      "aliases": [
+        "liquid assets",
+        "liquidity"
+      ],
+      "definition": "Cash or an account you can turn into cash quickly without losing value, such as checking or savings.",
+      "related": [
+        "asset",
+        "emergency-fund-ratio",
+        "current-ratio"
+      ]
+    },
+    {
+      "id": "loan-term",
+      "term": "Loan term",
+      "aliases": [
+        "term"
+      ],
+      "definition": "The length of time you have to repay a loan, such as 60 months.",
+      "related": [
+        "amortization",
+        "refinance"
+      ]
+    },
+    {
+      "id": "long-term-capital-gain",
+      "term": "Long-term capital gain",
+      "aliases": [],
+      "definition": "A gain on an asset held more than one year, taxed at lower capital gains rates.",
+      "related": [
+        "short-term-capital-gain",
+        "qualified-dividend"
+      ]
+    },
+    {
+      "id": "long-term-liability",
+      "term": "Long-term liability",
+      "aliases": [
+        "long-term liabilities",
+        "long-term debt"
+      ],
+      "definition": "A debt paid off over many years, such as a mortgage, car loan or student loan.",
+      "related": [
+        "liability",
+        "current-liability"
+      ]
+    },
+    {
+      "id": "longevity-risk",
+      "term": "Longevity risk",
+      "aliases": [
+        "risk of outliving savings"
+      ],
+      "definition": "The chance that you live longer than your savings last.",
+      "related": [
+        "life-expectancy",
+        "planning-horizon",
+        "lifetime-income"
+      ]
+    },
+    {
+      "id": "marginal-tax-rate",
+      "term": "Marginal tax rate",
+      "aliases": [
+        "marginal rate"
+      ],
+      "definition": "The tax rate on your next dollar of taxable income, which is also roughly the rate a new deduction would save.",
+      "related": [
+        "effective-tax-rate",
+        "tax-bracket"
+      ]
+    },
+    {
+      "id": "market-value",
+      "term": "Market value",
+      "aliases": [
+        "fair market value"
+      ],
+      "definition": "The price a buyer would pay for something today, not what you originally paid.",
+      "related": [
+        "asset",
+        "balance-sheet"
+      ]
+    },
+    {
+      "id": "married-filing-jointly",
+      "term": "Married filing jointly",
+      "aliases": [
+        "MFJ",
+        "joint return"
+      ],
+      "definition": "A filing status where a married couple reports all their income, deductions and credits together on one return.",
+      "related": [
+        "filing-status",
+        "married-filing-separately"
+      ]
+    },
+    {
+      "id": "married-filing-separately",
+      "term": "Married filing separately",
+      "aliases": [
+        "MFS"
+      ],
+      "definition": "A filing status where each spouse files their own return. Many credits and deductions are limited or unavailable under it.",
+      "related": [
+        "filing-status",
+        "married-filing-jointly"
+      ]
+    },
+    {
+      "id": "minimum-payment",
+      "term": "Minimum payment",
+      "aliases": [
+        "minimum due"
+      ],
+      "definition": "The smallest amount a lender requires you to pay each month to keep the account in good standing.",
+      "related": [
+        "debt-avalanche",
+        "debt-snowball"
+      ]
+    },
+    {
+      "id": "modified-adjusted-gross-income",
+      "term": "Modified adjusted gross income",
+      "aliases": [
+        "MAGI"
+      ],
+      "definition": "AGI with certain items added back. Each rule that uses MAGI defines its own add-backs, and for many people MAGI equals AGI.",
+      "related": [
+        "adjusted-gross-income",
+        "phase-out"
+      ]
+    },
+    {
+      "id": "monte-carlo-simulation",
+      "term": "Monte Carlo simulation",
+      "aliases": [
+        "Monte Carlo projection"
+      ],
+      "definition": "A method that runs a plan through thousands of random return paths and reports the range of outcomes.",
+      "related": [
+        "deterministic-projection",
+        "sequence-of-returns-risk"
+      ]
+    },
+    {
+      "id": "needs",
+      "term": "Needs",
+      "aliases": [
+        "need"
+      ],
+      "definition": "Costs you must pay to live and work, such as housing, basic food, utilities, insurance and minimum debt payments.",
+      "related": [
+        "wants",
+        "fifty-thirty-twenty"
+      ]
+    },
+    {
+      "id": "nest-egg",
+      "term": "Nest egg",
+      "aliases": [
+        "retirement savings target"
+      ],
+      "definition": "The pool of savings you plan to draw from in retirement.",
+      "related": [
+        "savings-gap",
+        "withdrawal-rate"
+      ]
+    },
+    {
+      "id": "net-cash-flow",
+      "term": "Net cash flow",
+      "aliases": [],
+      "definition": "Income minus expenses and planned savings for a period. Positive means a surplus; negative means a deficit.",
+      "related": [
+        "surplus",
+        "deficit",
+        "cash-flow-statement"
+      ]
+    },
+    {
+      "id": "net-investment-income-tax",
+      "term": "Net investment income tax",
+      "aliases": [
+        "NIIT"
+      ],
+      "definition": "An extra tax on investment income for households whose MAGI is above a fixed threshold.",
+      "related": [
+        "modified-adjusted-gross-income",
+        "capital-gain"
+      ]
+    },
+    {
+      "id": "net-present-value",
+      "term": "Net present value (NPV)",
+      "aliases": [
+        "NPV"
+      ],
+      "definition": "The sum of all cash flows of a choice, each shrunk to today's dollars at a discount rate, including the cost today. Above zero means the choice beats the discount rate.",
+      "related": [
+        "internal-rate-of-return",
+        "discount-rate",
+        "present-value"
+      ]
+    },
+    {
+      "id": "net-unearned-income",
+      "term": "Net unearned income",
+      "aliases": [],
+      "definition": "The part of a child's unearned income above the kiddie tax threshold, which is taxed at the parent's rate.",
+      "related": [
+        "kiddie-tax",
+        "unearned-income"
+      ]
+    },
+    {
+      "id": "net-worth",
+      "term": "Net worth",
+      "aliases": [
+        "household net worth"
+      ],
+      "definition": "What you own minus what you owe at one point in time.",
+      "related": [
+        "cash-flow",
+        "financial-planning"
+      ]
+    },
+    {
+      "id": "net-worth-to-income",
+      "term": "Net worth to income",
+      "aliases": [
+        "net worth to income ratio"
+      ],
+      "definition": "Net worth divided by a year of gross income. It shows how much wealth you have built compared with what you earn.",
+      "related": [
+        "net-worth",
+        "gross-income"
+      ]
+    },
+    {
+      "id": "nominal-return",
+      "term": "Nominal return",
+      "aliases": [
+        "nominal rate",
+        "stated return"
+      ],
+      "definition": "The growth you see in dollars, before removing the effect of inflation.",
+      "related": [
+        "real-return",
+        "inflation"
+      ]
+    },
+    {
+      "id": "nondeductible-ira-contribution",
+      "term": "Nondeductible IRA contribution",
+      "aliases": [
+        "after-tax IRA contribution"
+      ],
+      "definition": "A traditional IRA contribution you do not deduct. It becomes basis and is reported on Form 8606.",
+      "related": [
+        "ira-basis",
+        "backdoor-roth"
+      ]
+    },
+    {
+      "id": "nonrefundable-credit",
+      "term": "Nonrefundable credit",
+      "aliases": [],
+      "definition": "A tax credit that can lower your tax to zero but not below; any unused part is generally lost.",
+      "related": [
+        "tax-credit",
+        "refundable-credit"
+      ]
+    },
+    {
+      "id": "opportunity-cost",
+      "term": "Opportunity cost",
+      "aliases": [],
+      "definition": "What you give up when you choose one use of money or time over the next-best use.",
+      "related": [
+        "trade-off",
+        "priority-matrix"
+      ]
+    },
+    {
+      "id": "ordinary-annuity",
+      "term": "Ordinary annuity",
+      "aliases": [
+        "payments at the end of each period",
+        "annuity immediate"
+      ],
+      "definition": "A stream of equal payments made at the end of each period, like most loan payments.",
+      "related": [
+        "annuity",
+        "annuity-due"
+      ]
+    },
+    {
+      "id": "origination-fee",
+      "term": "Origination fee",
+      "aliases": [],
+      "definition": "A one-time fee a lender charges to make a loan, often taken out of the loan amount.",
+      "related": [
+        "debt-consolidation",
+        "closing-costs"
+      ]
+    },
+    {
+      "id": "overdraft",
+      "term": "Overdraft",
+      "aliases": [
+        "overdraft fee"
+      ],
+      "definition": "When a payment goes through even though your account lacks the money, often followed by a bank fee.",
+      "related": [
+        "autopay"
+      ]
+    },
+    {
+      "id": "pay-yourself-first",
+      "term": "Pay yourself first",
+      "aliases": [],
+      "definition": "A budgeting approach where savings are moved out on payday, before any other spending.",
+      "related": [
+        "budget",
+        "savings-rate"
+      ]
+    },
+    {
+      "id": "payroll-tax",
+      "term": "Payroll tax",
+      "aliases": [
+        "FICA"
+      ],
+      "definition": "Social Security and Medicare taxes taken out of wages, separate from income tax.",
+      "related": [
+        "withholding"
+      ]
+    },
+    {
+      "id": "periodic-rate",
+      "term": "Periodic rate",
+      "aliases": [
+        "rate per period",
+        "monthly rate"
+      ],
+      "definition": "The interest rate for one compounding period, found by dividing the yearly rate by the number of periods in a year.",
+      "related": [
+        "compounding-frequency",
+        "apr"
+      ]
+    },
+    {
+      "id": "phase-out",
+      "term": "Phase-out",
+      "aliases": [
+        "phaseout"
+      ],
+      "definition": "A gradual reduction of a tax benefit as income rises above a threshold, until the benefit is gone or reaches a floor.",
+      "related": [
+        "modified-adjusted-gross-income"
+      ]
+    },
+    {
+      "id": "plan-monitoring",
+      "term": "Plan monitoring",
+      "aliases": [
+        "plan review",
+        "reviewing the plan"
+      ],
+      "definition": "Checking a plan's progress on a schedule and after big life events, then updating it when facts or assumptions change.",
+      "related": [
+        "planning-process",
+        "implementation",
+        "assumption"
+      ]
+    },
+    {
+      "id": "plan-report",
+      "term": "Plan report",
+      "aliases": [],
+      "definition": "A summary built on your device that gathers your chosen results, the assumptions behind them and the rule pack year used.",
+      "related": [
+        "comprehensive-financial-plan",
+        "annual-review"
+      ]
+    },
+    {
+      "id": "planning-horizon",
+      "term": "Planning horizon",
+      "aliases": [
+        "planning age"
+      ],
+      "definition": "The age a financial plan is built to last until. It is usually set well past average life expectancy.",
+      "related": [
+        "life-expectancy",
+        "longevity-risk"
+      ]
+    },
+    {
+      "id": "prepayment",
+      "term": "Prepayment",
+      "aliases": [
+        "extra payment",
+        "prepay"
+      ],
+      "definition": "Paying more than the required amount on a loan, which lowers the principal faster when applied to it.",
+      "related": [
+        "principal",
+        "amortization"
+      ]
+    },
+    {
+      "id": "present-value",
+      "term": "Present value",
+      "aliases": [
+        "PV",
+        "today's value"
+      ],
+      "definition": "What a future amount, or a series of future payments, is worth today at a given discount rate.",
+      "related": [
+        "future-value",
+        "discount-rate",
+        "time-value-of-money"
+      ]
+    },
+    {
+      "id": "principal",
+      "term": "Principal",
+      "aliases": [],
+      "definition": "The amount borrowed, or the part of it still owed, not counting interest.",
+      "related": [
+        "interest",
+        "amortization"
+      ]
+    },
+    {
+      "id": "priority-matrix",
+      "term": "Priority matrix",
+      "aliases": [
+        "importance-urgency grid",
+        "goal matrix"
+      ],
+      "definition": "A grid that places each goal by how important and how urgent it is, to help decide which goals to fund first.",
+      "related": [
+        "opportunity-cost",
+        "sequencing",
+        "financial-goal"
+      ]
+    },
+    {
+      "id": "priority-score",
+      "term": "Priority score",
+      "aliases": [
+        "importance times urgency"
+      ],
+      "definition": "A simple ranking found by multiplying 1-to-5 ratings for how important and how urgent an action is.",
+      "related": [
+        "action-plan"
+      ]
+    },
+    {
+      "id": "pro-rata-rule",
+      "term": "Pro-rata rule",
+      "aliases": [
+        "aggregation rule"
+      ],
+      "definition": "The rule that treats any IRA withdrawal or conversion as a mix of basis and pre-tax money, in proportion to all your traditional, SEP and SIMPLE IRA balances.",
+      "related": [
+        "ira-basis",
+        "roth-conversion"
+      ]
+    },
+    {
+      "id": "progressive-tax",
+      "term": "Progressive tax",
+      "aliases": [],
+      "definition": "A tax whose rate rises as income rises, so higher slices of income are taxed at higher rates.",
+      "related": [
+        "tax-bracket",
+        "marginal-tax-rate"
+      ]
+    },
+    {
+      "id": "promotional-rate",
+      "term": "Promotional rate",
+      "aliases": [
+        "introductory rate",
+        "intro APR",
+        "teaser rate"
+      ],
+      "definition": "A low interest rate offered for a limited time. Any remaining balance is charged the regular rate when it ends.",
+      "related": [
+        "balance-transfer",
+        "deferred-interest",
+        "apr"
+      ]
+    },
+    {
+      "id": "purchasing-power",
+      "term": "Purchasing power",
+      "aliases": [
+        "buying power"
+      ],
+      "definition": "How much a sum of money can actually buy. Inflation lowers it over time.",
+      "related": [
+        "inflation",
+        "real-return"
+      ]
+    },
+    {
+      "id": "qualified-distribution",
+      "term": "Qualified distribution",
+      "aliases": [
+        "qualified Roth distribution"
+      ],
+      "definition": "A withdrawal from a Roth account that meets the age or other conditions and the five-year rule, so it is tax-free.",
+      "related": [
+        "roth-ira",
+        "designated-roth-account"
+      ]
+    },
+    {
+      "id": "qualified-dividend",
+      "term": "Qualified dividend",
+      "aliases": [],
+      "definition": "A dividend that meets holding and source rules and is taxed at the same lower rates as long-term capital gains.",
+      "related": [
+        "long-term-capital-gain"
+      ]
+    },
+    {
+      "id": "qualified-overtime",
+      "term": "Qualified overtime",
+      "aliases": [
+        "overtime deduction",
+        "no tax on overtime"
+      ],
+      "definition": "The premium part of overtime pay required by federal labor law, above the regular rate, which may be deducted up to a cap for a limited number of years.",
+      "related": [
+        "qualified-tips",
+        "phase-out",
+        "sunset"
+      ]
+    },
+    {
+      "id": "qualified-tips",
+      "term": "Qualified tips",
+      "aliases": [
+        "tips deduction",
+        "no tax on tips"
+      ],
+      "definition": "Voluntary, reported tips in a job that customarily received tips, which may be deducted up to a cap for a limited number of years.",
+      "related": [
+        "qualified-overtime",
+        "phase-out",
+        "sunset"
+      ]
+    },
+    {
+      "id": "qualifying-surviving-spouse",
+      "term": "Qualifying surviving spouse",
+      "aliases": [
+        "qualifying widow(er)",
+        "QSS"
+      ],
+      "definition": "A filing status that lets a widowed person with a dependent child use joint-filer amounts for the two years after the year the spouse died.",
+      "related": [
+        "filing-status",
+        "married-filing-jointly"
+      ]
+    },
+    {
+      "id": "rate-of-return",
+      "term": "Rate of return",
+      "aliases": [
+        "yearly return"
+      ],
+      "definition": "The gain or loss on money over a period, shown as a percent of the starting amount.",
+      "related": [
+        "nominal-return",
+        "real-return",
+        "compound-interest"
+      ]
+    },
+    {
+      "id": "real-return",
+      "term": "Real return",
+      "aliases": [
+        "real rate of return",
+        "inflation-adjusted return"
+      ],
+      "definition": "The return after removing the effect of inflation. It shows how much your buying power grew.",
+      "related": [
+        "nominal-return",
+        "inflation",
+        "purchasing-power"
+      ]
+    },
+    {
+      "id": "rebalancing",
+      "term": "Rebalancing",
+      "aliases": [],
+      "definition": "Moving money among investments so your mix returns to the target allocation you chose.",
+      "related": [
+        "asset-allocation",
+        "annual-review"
+      ]
+    },
+    {
+      "id": "refinance",
+      "term": "Refinance",
+      "aliases": [
+        "refinancing",
+        "refi"
+      ],
+      "definition": "Replacing a loan with a new one, usually to change the rate, the term, or both.",
+      "related": [
+        "closing-costs",
+        "break-even-point",
+        "cash-out-refinance"
+      ]
+    },
+    {
+      "id": "refundable-credit",
+      "term": "Refundable credit",
+      "aliases": [],
+      "definition": "A tax credit that can be paid to you as a refund even if it is larger than the tax you owe.",
+      "related": [
+        "tax-credit",
+        "nonrefundable-credit"
+      ]
+    },
+    {
+      "id": "regulation-best-interest",
+      "term": "Regulation Best Interest",
+      "aliases": [
+        "Reg BI",
+        "best interest standard"
+      ],
+      "definition": "An SEC rule that requires brokers to act in a retail customer's best interest when making a recommendation and to address their conflicts. It is not the same as an ongoing fiduciary duty.",
+      "related": [
+        "fiduciary",
+        "suitability-standard",
+        "conflict-of-interest"
+      ]
+    },
+    {
+      "id": "regulation-f",
+      "term": "Regulation F",
+      "aliases": [
+        "Reg F"
+      ],
+      "definition": "The CFPB rule that carries out the Fair Debt Collection Practices Act, with detailed rules on notices, contact and disputes.",
+      "related": [
+        "fdcpa",
+        "validation-notice"
+      ]
+    },
+    {
+      "id": "repayment-period",
+      "term": "Repayment period",
+      "aliases": [],
+      "definition": "The stage of a HELOC after the draw period, when you can no longer borrow and must repay principal and interest.",
+      "related": [
+        "heloc",
+        "draw-period"
+      ]
+    },
+    {
+      "id": "replacement-ratio",
+      "term": "Replacement ratio",
+      "aliases": [
+        "income replacement ratio"
+      ],
+      "definition": "The share of your pre-retirement income you expect to need each year in retirement. Planners use a conventional range as a quick starting point, not a rule.",
+      "related": [
+        "expense-method",
+        "retirement-needs-analysis"
+      ]
+    },
+    {
+      "id": "required-beginning-date",
+      "term": "Required beginning date",
+      "aliases": [],
+      "definition": "The deadline for your first required minimum distribution, generally April 1 of the year after you reach the RMD starting age.",
+      "related": [
+        "required-minimum-distribution"
+      ]
+    },
+    {
+      "id": "required-minimum-distribution",
+      "term": "Required minimum distribution",
+      "aliases": [
+        "RMD"
+      ],
+      "definition": "The smallest amount you must withdraw each year from certain retirement accounts once you reach the age set by law.",
+      "related": [
+        "required-beginning-date",
+        "uniform-lifetime-table",
+        "distribution-period"
+      ]
+    },
+    {
+      "id": "retirement-needs-analysis",
+      "term": "Retirement needs analysis",
+      "aliases": [
+        "needs analysis"
+      ],
+      "definition": "An estimate of how much you will spend each year in retirement, how much other income will cover, and how much savings you need for the rest.",
+      "related": [
+        "replacement-ratio",
+        "expense-method",
+        "savings-gap"
+      ]
+    },
+    {
+      "id": "right-of-rescission",
+      "term": "Right of rescission",
+      "aliases": [
+        "rescission"
+      ],
+      "definition": "A short legal window after closing on many loans secured by your main home when you can cancel without penalty.",
+      "related": [
+        "refinance",
+        "heloc"
+      ]
+    },
+    {
+      "id": "rollover-payment",
+      "term": "Rollover payment",
+      "aliases": [
+        "debt roll-over"
+      ],
+      "definition": "The payment freed up when one debt is paid off, which is added to the payment on the next debt.",
+      "related": [
+        "debt-avalanche",
+        "debt-snowball"
+      ]
+    },
+    {
+      "id": "roth-catch-up-rule",
+      "term": "Roth catch-up rule",
+      "aliases": [
+        "mandatory Roth catch-up"
+      ],
+      "definition": "A rule requiring workplace plan catch-up contributions to be made as Roth if the worker's prior-year FICA wages from the plan sponsor exceeded a set threshold.",
+      "related": [
+        "catch-up-contribution",
+        "fica-wages",
+        "designated-roth-account"
+      ]
+    },
+    {
+      "id": "roth-conversion",
+      "term": "Roth conversion",
+      "aliases": [
+        "conversion"
+      ],
+      "definition": "Moving money from a traditional IRA or similar account to a Roth IRA. The pre-tax part is taxed in the year of the conversion.",
+      "related": [
+        "pro-rata-rule",
+        "backdoor-roth",
+        "roth-ira"
+      ]
+    },
+    {
+      "id": "roth-ira",
+      "term": "Roth IRA",
+      "aliases": [],
+      "definition": "An IRA funded with after-tax money. Qualified distributions, including growth, are tax-free, and the original owner has no required minimum distributions.",
+      "related": [
+        "traditional-ira",
+        "qualified-distribution",
+        "roth-conversion"
+      ]
+    },
+    {
+      "id": "rule-of-72",
+      "term": "Rule of 72",
+      "aliases": [],
+      "definition": "A shortcut for doubling time: divide 72 by the yearly rate in percent to estimate how many years it takes an amount to double.",
+      "related": [
+        "doubling-time",
+        "compound-interest"
+      ]
+    },
+    {
+      "id": "safe-harbor",
+      "term": "Safe harbor",
+      "aliases": [],
+      "definition": "A rule that protects you from a penalty if you meet a set test, such as paying enough during the year based on this year's or last year's tax.",
+      "related": [
+        "underpayment-penalty",
+        "estimated-tax"
+      ]
+    },
+    {
+      "id": "salt-cap",
+      "term": "SALT cap",
+      "aliases": [
+        "state and local tax cap",
+        "SALT deduction limit"
+      ],
+      "definition": "The limit on how much state and local income, sales and property tax you can include in itemized deductions.",
+      "related": [
+        "itemized-deductions",
+        "phase-out"
+      ]
+    },
+    {
+      "id": "savings-gap",
+      "term": "Savings gap",
+      "aliases": [
+        "retirement gap"
+      ],
+      "definition": "The difference between the savings your plan needs at retirement and what your current savings and contributions will likely grow to.",
+      "related": [
+        "nest-egg",
+        "retirement-needs-analysis"
+      ]
+    },
+    {
+      "id": "savings-rate",
+      "term": "Savings rate",
+      "aliases": [],
+      "definition": "The share of income you save, including retirement contributions and transfers to savings.",
+      "related": [
+        "budget",
+        "pay-yourself-first"
+      ]
+    },
+    {
+      "id": "senior-deduction",
+      "term": "Senior deduction",
+      "aliases": [
+        "enhanced deduction for seniors"
+      ],
+      "definition": "A temporary deduction for each filer age 65 or older, available whether or not you itemize and reduced at higher incomes.",
+      "related": [
+        "phase-out",
+        "sunset",
+        "standard-deduction"
+      ]
+    },
+    {
+      "id": "sequence-of-returns-risk",
+      "term": "Sequence of returns risk",
+      "aliases": [
+        "sequence risk"
+      ],
+      "definition": "The risk that poor investment returns arrive early in retirement, when withdrawals do the most lasting damage.",
+      "related": [
+        "withdrawal-rate",
+        "deterministic-projection",
+        "monte-carlo-simulation"
+      ]
+    },
+    {
+      "id": "sequencing",
+      "term": "Sequencing",
+      "aliases": [
+        "goal sequencing"
+      ],
+      "definition": "Funding goals one after another, so that when one goal is finished its monthly amount moves to the next goal.",
+      "related": [
+        "priority-matrix",
+        "trade-off"
+      ]
+    },
+    {
+      "id": "short-term-capital-gain",
+      "term": "Short-term capital gain",
+      "aliases": [],
+      "definition": "A gain on an asset held one year or less, taxed at ordinary income rates.",
+      "related": [
+        "long-term-capital-gain",
+        "holding-period"
+      ]
+    },
+    {
+      "id": "simple-interest",
+      "term": "Simple interest",
+      "aliases": [],
+      "definition": "Interest paid only on the original amount, not on interest already earned.",
+      "related": [
+        "compound-interest"
+      ]
+    },
+    {
+      "id": "sinking-fund",
+      "term": "Sinking fund",
+      "aliases": [
+        "sinking funds"
+      ],
+      "definition": "Money set aside a little at a time for a known future cost, such as insurance premiums or holiday gifts.",
+      "related": [
+        "irregular-expense",
+        "emergency-fund"
+      ]
+    },
+    {
+      "id": "smart-goal",
+      "term": "SMART goal",
+      "aliases": [
+        "SMART"
+      ],
+      "definition": "A goal that is specific, measurable, achievable, relevant and time-bound.",
+      "related": [
+        "financial-goal",
+        "time-horizon"
+      ]
+    },
+    {
+      "id": "spousal-ira",
+      "term": "Spousal IRA",
+      "aliases": [],
+      "definition": "An IRA funded for a spouse with little or no pay, using the other spouse's compensation, when the couple files jointly.",
+      "related": [
+        "individual-retirement-account",
+        "taxable-compensation"
+      ]
+    },
+    {
+      "id": "standard-deduction",
+      "term": "Standard deduction",
+      "aliases": [],
+      "definition": "A flat amount, set by law for each filing status, that you can subtract from AGI instead of listing your actual deductible expenses.",
+      "related": [
+        "itemized-deductions",
+        "taxable-income"
+      ]
+    },
+    {
+      "id": "statute-of-limitations",
+      "term": "Statute of limitations",
+      "aliases": [],
+      "definition": "A time limit set by state law for suing over a debt.",
+      "related": [
+        "time-barred-debt"
+      ]
+    },
+    {
+      "id": "still-working-exception",
+      "term": "Still-working exception",
+      "aliases": [],
+      "definition": "A plan rule that may let an employee who does not own more than a small share of the business delay RMDs from that employer's plan until retiring. It never applies to IRAs.",
+      "related": [
+        "required-minimum-distribution"
+      ]
+    },
+    {
+      "id": "suitability-standard",
+      "term": "Suitability standard",
+      "aliases": [
+        "suitability"
+      ],
+      "definition": "A rule that a recommended product must fit the customer's age, goals, money and risk comfort. A product can be suitable without being the best or lowest-cost choice.",
+      "related": [
+        "fiduciary",
+        "regulation-best-interest"
+      ]
+    },
+    {
+      "id": "sunset",
+      "term": "Sunset",
+      "aliases": [
+        "sunset provision",
+        "expiring provision"
+      ],
+      "definition": "A built-in end date in a law after which a provision stops applying unless lawmakers extend it.",
+      "related": []
+    },
+    {
+      "id": "surplus",
+      "term": "Surplus",
+      "aliases": [
+        "cash flow surplus"
+      ],
+      "definition": "Money left over after expenses and planned savings. It still needs a job in your plan.",
+      "related": [
+        "net-cash-flow",
+        "deficit"
+      ]
+    },
+    {
+      "id": "take-home-pay",
+      "term": "Take-home pay",
+      "aliases": [
+        "net pay",
+        "take home pay"
+      ],
+      "definition": "The money that reaches your bank account after taxes and payroll deductions are taken out of your paycheck.",
+      "related": [
+        "gross-income",
+        "budget"
+      ]
+    },
+    {
+      "id": "tax-bracket",
+      "term": "Tax bracket",
+      "aliases": [
+        "bracket"
+      ],
+      "definition": "A range of taxable income that is taxed at one rate. Income fills the brackets from the lowest up.",
+      "related": [
+        "marginal-tax-rate",
+        "progressive-tax"
+      ]
+    },
+    {
+      "id": "tax-credit",
+      "term": "Tax credit",
+      "aliases": [
+        "credit"
+      ],
+      "definition": "An amount subtracted directly from your tax, dollar for dollar.",
+      "related": [
+        "refundable-credit",
+        "nonrefundable-credit",
+        "tax-deduction"
+      ]
+    },
+    {
+      "id": "tax-deduction",
+      "term": "Tax deduction",
+      "aliases": [
+        "deduction"
+      ],
+      "definition": "An amount subtracted from income before tax is figured. It saves roughly your marginal rate times the amount.",
+      "related": [
+        "tax-credit",
+        "standard-deduction"
+      ]
+    },
+    {
+      "id": "taxable-compensation",
+      "term": "Taxable compensation",
+      "aliases": [
+        "earned income",
+        "compensation"
+      ],
+      "definition": "Pay from work, such as wages, tips and self-employment earnings, which you need in order to contribute to an IRA.",
+      "related": [
+        "individual-retirement-account",
+        "spousal-ira"
+      ]
+    },
+    {
+      "id": "taxable-income",
+      "term": "Taxable income",
+      "aliases": [],
+      "definition": "The income the tax brackets are applied to: AGI minus the standard or itemized deduction and any other allowed deductions.",
+      "related": [
+        "adjusted-gross-income",
+        "tax-bracket"
+      ]
+    },
+    {
+      "id": "time-horizon",
+      "term": "Time horizon",
+      "aliases": [],
+      "definition": "How long you have until you need the money for a goal.",
+      "related": [
+        "financial-goal",
+        "smart-goal"
+      ]
+    },
+    {
+      "id": "time-value-of-money",
+      "term": "Time value of money",
+      "aliases": [
+        "TVM"
+      ],
+      "definition": "The idea that money available now is worth more than the same amount later, because it can earn a return and because prices tend to rise.",
+      "related": [
+        "future-value",
+        "present-value",
+        "compound-interest"
+      ]
+    },
+    {
+      "id": "time-barred-debt",
+      "term": "Time-barred debt",
+      "aliases": [
+        "old debt",
+        "zombie debt"
+      ],
+      "definition": "A debt that is past the statute of limitations. Collectors may not sue or threaten to sue over it.",
+      "related": [
+        "statute-of-limitations",
+        "regulation-f"
+      ]
+    },
+    {
+      "id": "todays-dollars",
+      "term": "Today's dollars",
+      "aliases": [
+        "real dollars",
+        "constant dollars"
+      ],
+      "definition": "A way of showing future amounts in terms of what they would buy at current prices, with future inflation removed.",
+      "related": [
+        "purchasing-power",
+        "real-return"
+      ]
+    },
+    {
+      "id": "trade-off",
+      "term": "Trade-off",
+      "aliases": [
+        "trade-offs",
+        "tradeoff"
+      ],
+      "definition": "A choice between two good things where getting more of one means getting less of the other.",
+      "related": [
+        "opportunity-cost",
+        "priority-matrix"
+      ]
+    },
+    {
+      "id": "traditional-ira",
+      "term": "Traditional IRA",
+      "aliases": [],
+      "definition": "An IRA where contributions may be deductible and withdrawals are generally taxed as income.",
+      "related": [
+        "roth-ira",
+        "nondeductible-ira-contribution",
+        "required-minimum-distribution"
+      ]
+    },
+    {
+      "id": "underpayment-penalty",
+      "term": "Underpayment penalty",
+      "aliases": [
+        "estimated tax penalty"
+      ],
+      "definition": "A charge, like interest, for not paying enough tax during the year through withholding or estimated payments.",
+      "related": [
+        "safe-harbor",
+        "withholding"
+      ]
+    },
+    {
+      "id": "unearned-income",
+      "term": "Unearned income",
+      "aliases": [
+        "investment income"
+      ],
+      "definition": "Income that comes from assets rather than work, such as interest, dividends, capital gains and rents.",
+      "related": [
+        "earned-income",
+        "kiddie-tax"
+      ]
+    },
+    {
+      "id": "uniform-lifetime-table",
+      "term": "Uniform Lifetime Table",
+      "aliases": [],
+      "definition": "The IRS table most account owners use to find the distribution period for their age when figuring an RMD.",
+      "related": [
+        "distribution-period",
+        "required-minimum-distribution"
+      ]
+    },
+    {
+      "id": "validation-notice",
+      "term": "Validation notice",
+      "aliases": [
+        "validation letter",
+        "debt validation notice"
+      ],
+      "definition": "A notice from a collector describing a debt, how much is claimed, how to dispute it, and the date to dispute by.",
+      "related": [
+        "itemization-date",
+        "debt-verification"
+      ]
+    },
+    {
+      "id": "variable-expense",
+      "term": "Variable expense",
+      "aliases": [
+        "variable expenses",
+        "variable cost"
+      ],
+      "definition": "A cost that changes from month to month, such as groceries, gas or eating out.",
+      "related": [
+        "fixed-expense",
+        "cash-flow-statement"
+      ]
+    },
+    {
+      "id": "variable-rate",
+      "term": "Variable rate",
+      "aliases": [
+        "adjustable rate",
+        "floating rate"
+      ],
+      "definition": "An interest rate that can rise or fall over time, usually with a market index.",
+      "related": [
+        "heloc",
+        "apr"
+      ]
+    },
+    {
+      "id": "vesting",
+      "term": "Vesting",
+      "aliases": [
+        "vested balance"
+      ],
+      "definition": "Ownership of the money in a retirement plan account. Your own deferrals are always fully vested; employer money may vest over time.",
+      "related": [
+        "employer-match"
+      ]
+    },
+    {
+      "id": "wants",
+      "term": "Wants",
+      "aliases": [
+        "want"
+      ],
+      "definition": "Spending that improves life but could be cut if needed, such as dining out or entertainment.",
+      "related": [
+        "needs",
+        "fifty-thirty-twenty"
+      ]
+    },
+    {
+      "id": "withdrawal-rate",
+      "term": "Withdrawal rate",
+      "aliases": [
+        "initial withdrawal rate"
+      ],
+      "definition": "The first-year withdrawal from savings divided by the starting balance, often raised for inflation in later years.",
+      "related": [
+        "nest-egg",
+        "sequence-of-returns-risk"
+      ]
+    },
+    {
+      "id": "withholding",
+      "term": "Withholding",
+      "aliases": [
+        "tax withholding"
+      ],
+      "definition": "Income tax your employer or payer takes out of your pay or benefits and sends to the IRS as a prepayment.",
+      "related": [
+        "form-w-4",
+        "estimated-tax"
+      ]
+    },
+    {
+      "id": "workplace-retirement-plan",
+      "term": "Workplace retirement plan",
+      "aliases": [
+        "employer plan",
+        "employer-sponsored plan"
+      ],
+      "definition": "A retirement savings plan an employer sets up under federal tax law, such as a 401(k), 403(b) or 457(b) plan.",
+      "related": [
+        "401k-plan",
+        "403b-plan",
+        "457b-plan"
+      ]
+    },
+    {
+      "id": "zero-based-budget",
+      "term": "Zero-based budget",
+      "aliases": [
+        "zero-based budgeting"
+      ],
+      "definition": "A budget that gives every dollar of income a job, so income minus all planned spending and saving equals zero.",
+      "related": [
+        "budget"
+      ]
+    }
+  ]
+}

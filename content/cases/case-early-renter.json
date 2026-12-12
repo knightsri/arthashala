@@ -1,0 +1,177 @@
+{
+  "id": "case-early-renter",
+  "name": "Jordan (case)",
+  "kind": "case",
+  "filingStatus": "single",
+  "stateCode": "OH",
+  "stateRate": 2.8,
+  "persons": [
+    {
+      "id": "p1",
+      "label": "Jordan",
+      "birthYear": 2000,
+      "employment": "employee",
+      "earnedIncome": 52000,
+      "coveredByPlan": true
+    }
+  ],
+  "dependents": [],
+  "accounts": [
+    {
+      "id": "a1",
+      "type": "checking",
+      "label": "Checking",
+      "owner": "p1",
+      "balance": 1800
+    },
+    {
+      "id": "a2",
+      "type": "savings",
+      "label": "Savings",
+      "owner": "p1",
+      "balance": 2600
+    },
+    {
+      "id": "a3",
+      "type": "401k",
+      "label": "401(k)",
+      "owner": "p1",
+      "balance": 7400,
+      "contributionRate": 5
+    }
+  ],
+  "assets": [
+    {
+      "id": "s1",
+      "type": "vehicle",
+      "label": "Car",
+      "value": 11000
+    }
+  ],
+  "debts": [
+    {
+      "id": "d1",
+      "type": "auto",
+      "label": "Car loan",
+      "balance": 8900,
+      "rate": 7.9,
+      "payment": 265,
+      "termMonths": 36
+    },
+    {
+      "id": "d2",
+      "type": "credit_card",
+      "label": "Credit card",
+      "balance": 2400,
+      "rate": 24.9,
+      "payment": 75
+    },
+    {
+      "id": "d3",
+      "type": "student_federal",
+      "label": "Federal student loan",
+      "balance": 18500,
+      "rate": 5.5,
+      "payment": 200
+    }
+  ],
+  "income": [
+    {
+      "id": "i1",
+      "source": "Salary",
+      "amount": 52000,
+      "frequency": "yearly",
+      "basis": "gross"
+    },
+    {
+      "id": "i2",
+      "source": "Paycheck (take-home)",
+      "amount": 1580,
+      "frequency": "biweekly",
+      "basis": "net"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "e1",
+      "category": "Rent",
+      "amount": 1250,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": true
+    },
+    {
+      "id": "e2",
+      "category": "Groceries",
+      "amount": 380,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e3",
+      "category": "Utilities and phone",
+      "amount": 160,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e4",
+      "category": "Car insurance and gas",
+      "amount": 230,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": true
+    },
+    {
+      "id": "e5",
+      "category": "Eating out",
+      "amount": 220,
+      "frequency": "monthly",
+      "kind": "variable",
+      "essential": false
+    },
+    {
+      "id": "e6",
+      "category": "Subscriptions",
+      "amount": 45,
+      "frequency": "monthly",
+      "kind": "fixed",
+      "essential": false
+    }
+  ],
+  "goals": [
+    {
+      "id": "g1",
+      "name": "Emergency fund (3 months)",
+      "target": 7500,
+      "date": "2027-12-31",
+      "priority": 1
+    },
+    {
+      "id": "g2",
+      "name": "Pay off credit card",
+      "target": 2400,
+      "date": "2027-06-30",
+      "priority": 1
+    }
+  ],
+  "assumptions": {
+    "inflation": 3,
+    "returnPre": 6,
+    "returnPost": 4.5,
+    "lifeExpectancy": 95,
+    "wageGrowth": 3.5
+  },
+  "insurance": [],
+  "snapshots": [],
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "stateTaxesSocialSecurity": false,
+  "stateTaxesRetirement": true,
+  "meta": {
+    "title": "Early-career renter",
+    "summary": "Jordan, 26, rents an apartment in Columbus, pays down a car loan and a credit card, and is building a first emergency fund.",
+    "lifeStage": "Early career"
+  }
+}
