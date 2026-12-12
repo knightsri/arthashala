@@ -1,0 +1,10 @@
+The rule pack data in this directory is dedicated to the public domain
+under Creative Commons CC0 1.0 Universal.
+
+Full notice: ../../../LICENSES/CC0-1.0.txt
+Legal code:  https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The code in packages/rules outside this directory (schema, resolver,
+tests) is licensed under Apache-2.0; see ../../../LICENSE.
+
+SPDX-License-Identifier: CC0-1.0

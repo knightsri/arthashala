@@ -1,0 +1,239 @@
+{
+  "id": "benchmarks/default",
+  "jurisdiction": "planning-conventions",
+  "kind": "benchmarks",
+  "tax_year": null,
+  "version": "1.0.0",
+  "currency": "USD",
+  "locale": "en-US",
+  "verified_on": "2026-12-11",
+  "sources": {
+    "conv-emergency": {
+      "title": "An essential guide to building an emergency fund",
+      "issuer": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+      "kind": "convention"
+    },
+    "conv-dti": {
+      "title": "What is a debt-to-income ratio?",
+      "issuer": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/",
+      "kind": "convention"
+    },
+    "conv-planning": {
+      "title": "Common financial planning conventions (not law)",
+      "issuer": "Arthashala maintainers",
+      "url": "https://github.com/knightsri/arthashala/blob/main/packages/rules/packs/benchmarks/README.md",
+      "kind": "convention"
+    },
+    "dol-retire": {
+      "title": "Top 10 Ways to Prepare for Retirement",
+      "issuer": "U.S. Department of Labor, Employee Benefits Security Administration",
+      "url": "https://www.dol.gov/sites/dolgov/files/ebsa/about-ebsa/our-activities/resource-center/publications/top-10-ways-to-prepare-for-retirement.pdf",
+      "kind": "convention"
+    },
+    "fed-inflation": {
+      "title": "Why does the Federal Reserve aim for inflation of 2 percent over the longer run?",
+      "issuer": "Board of Governors of the Federal Reserve System",
+      "url": "https://www.federalreserve.gov/faqs/economy_14400.htm",
+      "kind": "convention"
+    }
+  },
+  "rules": [
+    {
+      "key": "benchmarks.emergency_fund.months_min",
+      "value": 3,
+      "unit": "months",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "Emergency fund"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "A widely used planning convention: three to six months of essential expenses. Households with variable income or one earner often aim higher. The CFPB guide explains how to start an emergency fund."
+    },
+    {
+      "key": "benchmarks.emergency_fund.months_max",
+      "value": 6,
+      "unit": "months",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "Emergency fund"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Upper end of the common three-to-six-month convention."
+    },
+    {
+      "key": "benchmarks.housing_ratio.max",
+      "value": 28,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-dti",
+        "section": "Front-end ratio convention"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "The '28/36' guideline used by many lenders: housing costs at or below about 28% of gross income. It is a convention, not a legal limit."
+    },
+    {
+      "key": "benchmarks.debt_to_income.max",
+      "value": 36,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-dti",
+        "section": "Back-end ratio convention"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "The back-end half of the 28/36 guideline. Lenders set their own limits; the CFPB page explains how the ratio is computed."
+    },
+    {
+      "key": "benchmarks.savings_rate.target",
+      "value": 15,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "Savings rate"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "A common planning target for long-term saving as a share of gross income, including any employer contribution."
+    },
+    {
+      "key": "benchmarks.current_ratio.min",
+      "value": 1,
+      "unit": "ratio",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "Current ratio"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Liquid assets should at least cover debts due within a year. Planners often prefer a ratio well above 1."
+    },
+    {
+      "key": "benchmarks.budget.needs",
+      "value": 50,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "50/30/20 method"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Share of after-tax income for needs under the 50/30/20 budgeting convention."
+    },
+    {
+      "key": "benchmarks.budget.wants",
+      "value": 30,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "50/30/20 method"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Share of after-tax income for wants under the 50/30/20 budgeting convention."
+    },
+    {
+      "key": "benchmarks.budget.savings",
+      "value": 20,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "50/30/20 method"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Share of after-tax income for saving and extra debt payments under the 50/30/20 budgeting convention."
+    },
+    {
+      "key": "benchmarks.retirement.replacement_ratio_min",
+      "value": 70,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "dol-retire",
+        "section": "Tip on retirement income needs"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "The DOL publication notes that people may need 70 to 90 percent of pre-retirement income. Individual needs vary widely."
+    },
+    {
+      "key": "benchmarks.retirement.replacement_ratio_max",
+      "value": 90,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "dol-retire",
+        "section": "Tip on retirement income needs"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Upper end of the range in the DOL publication."
+    },
+    {
+      "key": "benchmarks.retirement.withdrawal_rate_reference",
+      "value": 4,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "conv-planning",
+        "section": "Withdrawal rate research reference"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "A starting withdrawal rate often cited from historical U.S. market studies of 30-year retirements. It is a research reference, not a rule or a guarantee."
+    },
+    {
+      "key": "benchmarks.assumptions.inflation",
+      "value": 3,
+      "unit": "percent",
+      "effective_from": "2000-01-01",
+      "effective_to": "2099-12-31",
+      "status": "official",
+      "source": {
+        "ref": "fed-inflation",
+        "section": "Longer-run inflation goal"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "A planning assumption set somewhat above the Federal Reserve's 2 percent longer-run goal to be conservative. Change it to model other paths."
+    }
+  ]
+}

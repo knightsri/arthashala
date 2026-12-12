@@ -1,0 +1,1718 @@
+{
+  "id": "us-federal/2026",
+  "jurisdiction": "us-federal",
+  "kind": "federal",
+  "tax_year": 2026,
+  "version": "1.0.0",
+  "currency": "USD",
+  "locale": "en-US",
+  "verified_on": "2026-12-11",
+  "sources": {
+    "rp-2025-32": {
+      "title": "Revenue Procedure 2025-32 (2026 inflation adjustments)",
+      "issuer": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+    },
+    "notice-2025-67": {
+      "title": "Notice 2025-67, 2026 Amounts Relating to Retirement Plans and IRAs, as Adjusted for Changes in Cost-of-Living",
+      "issuer": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+    },
+    "pl-119-21": {
+      "title": "Public Law 119-21 (One Big Beautiful Bill Act), 139 Stat. 72",
+      "issuer": "U.S. Congress",
+      "url": "https://www.congress.gov/119/plaws/publ21/PLAW-119publ21.pdf",
+      "published": "2025-07-04"
+    },
+    "irc": {
+      "title": "Internal Revenue Code (Title 26, United States Code), as amended through Pub. L. 119-21",
+      "issuer": "U.S. Congress (text via Legal Information Institute, Cornell Law School)",
+      "url": "https://www.law.cornell.edu/uscode/text/26"
+    },
+    "ssa-fr-2026": {
+      "title": "Cost-of-Living Increase and Other Determinations for 2026 (Docket No. SSA-2025-0255), 90 FR 49047",
+      "issuer": "Social Security Administration (Federal Register)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-03/pdf/2025-19763.pdf",
+      "published": "2025-11-03"
+    },
+    "ssa-act-216l": {
+      "title": "Social Security Act sec. 216(l), 42 U.S.C. 416(l) (retirement age)",
+      "issuer": "U.S. Congress (text via Legal Information Institute, Cornell Law School)",
+      "url": "https://www.law.cornell.edu/uscode/text/42/416"
+    },
+    "cfr-1.401a9-9": {
+      "title": "26 CFR 1.401(a)(9)-9, Life expectancy and Uniform Lifetime tables (T.D. 9930, as amended by T.D. 10001)",
+      "issuer": "U.S. Department of the Treasury / IRS (text via Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/cfr/text/26/1.401(a)(9)-9"
+    },
+    "sch-se-2026": {
+      "title": "2026 Schedule SE (Form 1040), Self-Employment Tax",
+      "issuer": "Internal Revenue Service",
+      "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf"
+    },
+    "cfr-1.401a9-2": {
+      "title": "26 CFR 1.401(a)(9)-2, Distributions commencing during an employee's lifetime",
+      "issuer": "eCFR (Office of the Federal Register / GPO)",
+      "url": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/section-1.401(a)(9)-2",
+      "published": "2024-07-19"
+    }
+  },
+  "rules": [
+    {
+      "key": "tax.income.brackets",
+      "value": {
+        "single": [
+          {
+            "from": 0,
+            "rate": 10
+          },
+          {
+            "from": 12400,
+            "rate": 12
+          },
+          {
+            "from": 50400,
+            "rate": 22
+          },
+          {
+            "from": 105700,
+            "rate": 24
+          },
+          {
+            "from": 201775,
+            "rate": 32
+          },
+          {
+            "from": 256225,
+            "rate": 35
+          },
+          {
+            "from": 640600,
+            "rate": 37
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "rate": 10
+          },
+          {
+            "from": 24800,
+            "rate": 12
+          },
+          {
+            "from": 100800,
+            "rate": 22
+          },
+          {
+            "from": 211400,
+            "rate": 24
+          },
+          {
+            "from": 403550,
+            "rate": 32
+          },
+          {
+            "from": 512450,
+            "rate": 35
+          },
+          {
+            "from": 768700,
+            "rate": 37
+          }
+        ],
+        "mfs": [
+          {
+            "from": 0,
+            "rate": 10
+          },
+          {
+            "from": 12400,
+            "rate": 12
+          },
+          {
+            "from": 50400,
+            "rate": 22
+          },
+          {
+            "from": 105700,
+            "rate": 24
+          },
+          {
+            "from": 201775,
+            "rate": 32
+          },
+          {
+            "from": 256225,
+            "rate": 35
+          },
+          {
+            "from": 384350,
+            "rate": 37
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "rate": 10
+          },
+          {
+            "from": 17700,
+            "rate": 12
+          },
+          {
+            "from": 67450,
+            "rate": 22
+          },
+          {
+            "from": 105700,
+            "rate": 24
+          },
+          {
+            "from": 201750,
+            "rate": 32
+          },
+          {
+            "from": 256200,
+            "rate": 35
+          },
+          {
+            "from": 640600,
+            "rate": 37
+          }
+        ],
+        "qss": [
+          {
+            "from": 0,
+            "rate": 10
+          },
+          {
+            "from": 24800,
+            "rate": 12
+          },
+          {
+            "from": 100800,
+            "rate": 22
+          },
+          {
+            "from": 211400,
+            "rate": 24
+          },
+          {
+            "from": 403550,
+            "rate": 32
+          },
+          {
+            "from": 512450,
+            "rate": 35
+          },
+          {
+            "from": 768700,
+            "rate": 37
+          }
+        ]
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.01, Tables 1-4 (Table 1 covers married filing jointly and surviving spouses)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "qss uses Table 1, which the source titles 'Married Individuals Filing Joint Returns and Surviving Spouses'. Rates made permanent by PL 119-21 sec. 70101 (Rev. Proc. 2025-32 sec. 2.01)."
+    },
+    {
+      "key": "tax.income.standard_deduction",
+      "value": {
+        "single": 16100,
+        "mfj": 32200,
+        "mfs": 16100,
+        "hoh": 24150,
+        "qss": 32200
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.14(1), standard deduction table"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "qss uses the row 'Married Individuals Filing Joint Returns and Surviving Spouses'."
+    },
+    {
+      "key": "tax.income.additional_standard_deduction.married",
+      "value": 1650,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.14(3)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Per condition (aged or blind). Source states the base amount $1,650; applies to married individuals and surviving spouses."
+    },
+    {
+      "key": "tax.income.additional_standard_deduction.unmarried",
+      "value": 2050,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.14(3)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Per condition. Source: increased to $2,050 if the individual is also unmarried and not a surviving spouse (single and head of household)."
+    },
+    {
+      "key": "tax.income.dependent_standard_deduction.minimum",
+      "value": 1350,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.14(2)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Dependent's standard deduction cannot exceed the greater of $1,350 or $450 plus earned income."
+    },
+    {
+      "key": "tax.income.dependent_standard_deduction.earned_income_addon",
+      "value": 450,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.14(2)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "tax.income.personal_exemption",
+      "value": 0,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 151(d)(5)(A), as amended by PL 119-21 sec. 70103(a)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "'The term exemption amount means zero' for taxable years beginning after December 31, 2017; PL 119-21 removed the 2025 end date, so this is now permanent."
+    },
+    {
+      "key": "tax.income.senior_deduction.amount",
+      "value": 6000,
+      "unit": "USD",
+      "applies_to": "each taxpayer (and spouse on a joint return) age 65+ by year end",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70103(a)(3), adding IRC sec. 151(d)(5)(C)(i)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not inflation indexed. Taxable years beginning before January 1, 2029 only. Married individuals must file jointly to claim it (no mfs value). Statute gives $150,000 only for a 'joint return'; qss is not a joint return, so qss uses $75,000 under the statutory text. Requires a valid SSN for each qualified individual."
+    },
+    {
+      "key": "tax.income.senior_deduction.phaseout_threshold",
+      "value": {
+        "single": 75000,
+        "mfj": 150000,
+        "hoh": 75000,
+        "qss": 75000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70103(a)(3), adding IRC sec. 151(d)(5)(C)(iii)(I)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "MAGI = AGI plus amounts excluded under secs. 911, 931, 933. Taxable years beginning before January 1, 2029 only. Married individuals must file jointly to claim it (no mfs value). Statute gives $150,000 only for a 'joint return'; qss is not a joint return, so qss uses $75,000 under the statutory text. Requires a valid SSN for each qualified individual."
+    },
+    {
+      "key": "tax.income.senior_deduction.phaseout_rate",
+      "value": 6,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70103(a)(3), adding IRC sec. 151(d)(5)(C)(iii)(I)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "$6,000 reduced by 6 percent of MAGI over the threshold."
+    },
+    {
+      "key": "tax.income.tips_deduction.cap",
+      "value": 25000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70201(a), adding IRC sec. 224(b)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Per return, not indexed. No deduction for taxable years beginning after December 31, 2028. Married individuals must file jointly (no mfs value). Statute gives $300,000 only for a 'joint return', so qss uses $150,000 under the statutory text."
+    },
+    {
+      "key": "tax.income.tips_deduction.phaseout_threshold",
+      "value": {
+        "single": 150000,
+        "mfj": 300000,
+        "hoh": 150000,
+        "qss": 150000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70201(a), adding IRC sec. 224(b)(2)(A)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "No deduction for taxable years beginning after December 31, 2028. Married individuals must file jointly (no mfs value). Statute gives $300,000 only for a 'joint return', so qss uses $150,000 under the statutory text."
+    },
+    {
+      "key": "tax.income.tips_deduction.phaseout_rate",
+      "value": 10,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70201(a), adding IRC sec. 224(b)(2)(A)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Reduced by $100 for each $1,000 of MAGI over the threshold (10 = $100 per $1,000). The statute says 'for each $1,000' without 'or fraction thereof'."
+    },
+    {
+      "key": "tax.income.overtime_deduction.cap",
+      "value": {
+        "single": 12500,
+        "mfj": 25000,
+        "hoh": 12500,
+        "qss": 12500
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70202(a), adding IRC sec. 225(b)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not indexed. Deduction covers only the premium portion of FLSA overtime pay. No deduction for taxable years beginning after December 31, 2028. Married individuals must file jointly (no mfs value). Joint-return amounts apply only to a 'joint return', so qss uses the non-joint amounts under the statutory text."
+    },
+    {
+      "key": "tax.income.overtime_deduction.phaseout_threshold",
+      "value": {
+        "single": 150000,
+        "mfj": 300000,
+        "hoh": 150000,
+        "qss": 150000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70202(a), adding IRC sec. 225(b)(2)(A)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "No deduction for taxable years beginning after December 31, 2028. Married individuals must file jointly (no mfs value). Joint-return amounts apply only to a 'joint return', so qss uses the non-joint amounts under the statutory text."
+    },
+    {
+      "key": "tax.income.overtime_deduction.phaseout_rate",
+      "value": 10,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70202(a), adding IRC sec. 225(b)(2)(A)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Reduced by $100 for each $1,000 of MAGI over the threshold."
+    },
+    {
+      "key": "tax.income.car_loan_interest.cap",
+      "value": 10000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70203(a), adding IRC sec. 163(h)(4)(C)(i)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not indexed. Loan must be incurred after 2024 for a new, U.S.-final-assembled vehicle under 14,000 lbs, secured by a first lien. Applies to taxable years beginning after December 31, 2024 and before January 1, 2029. No joint-filing requirement in the statute, so mfs may claim it with the non-joint threshold. qss uses the non-joint threshold because the $200,000 amount applies only to a 'joint return'."
+    },
+    {
+      "key": "tax.income.car_loan_interest.phaseout_threshold",
+      "value": {
+        "single": 100000,
+        "mfj": 200000,
+        "mfs": 100000,
+        "hoh": 100000,
+        "qss": 100000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70203(a), adding IRC sec. 163(h)(4)(C)(ii)(I)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Applies to taxable years beginning after December 31, 2024 and before January 1, 2029. No joint-filing requirement in the statute, so mfs may claim it with the non-joint threshold. qss uses the non-joint threshold because the $200,000 amount applies only to a 'joint return'."
+    },
+    {
+      "key": "tax.income.car_loan_interest.phaseout_rate",
+      "value": 20,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2028-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70203(a), adding IRC sec. 163(h)(4)(C)(ii)(I)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Reduced by $200 for each $1,000 (or portion thereof) of MAGI over the threshold, so a partial $1,000 counts as a full step."
+    },
+    {
+      "key": "tax.income.salt_cap.amount",
+      "value": {
+        "single": 40400,
+        "mfj": 40400,
+        "mfs": 20200,
+        "hoh": 40400,
+        "qss": 40400
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2029-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70120(a)-(b), IRC sec. 164(b)(6) and 164(b)(7)(A)(ii)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "PL 119-21 sets the 2026 amounts in the statute ($40,400 cap, $505,000 threshold); the cap is 101 percent of the prior year amount for 2027-2029 and the threshold is 101 percent of the prior year amount after 2026. For taxable years beginning after 2029 the cap reverts to $10,000 ($5,000 mfs) and the MAGI phasedown no longer applies. mfs gets half of each amount under IRC sec. 164(b)(6) and (7)(B)(i)."
+    },
+    {
+      "key": "tax.income.salt_cap.phaseout_threshold",
+      "value": {
+        "single": 505000,
+        "mfj": 505000,
+        "mfs": 252500,
+        "hoh": 505000,
+        "qss": 505000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2029-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70120(b), IRC sec. 164(b)(7)(B)(i)-(ii)(II)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Same threshold for joint and single filers; half for mfs. PL 119-21 sets the 2026 amounts in the statute ($40,400 cap, $505,000 threshold); the cap is 101 percent of the prior year amount for 2027-2029 and the threshold is 101 percent of the prior year amount after 2026. For taxable years beginning after 2029 the cap reverts to $10,000 ($5,000 mfs) and the MAGI phasedown no longer applies. mfs gets half of each amount under IRC sec. 164(b)(6) and (7)(B)(i)."
+    },
+    {
+      "key": "tax.income.salt_cap.phaseout_rate",
+      "value": 30,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2029-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70120(b), IRC sec. 164(b)(7)(B)(i)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Cap reduced by 30 percent of MAGI over the threshold, for taxable years beginning before January 1, 2030."
+    },
+    {
+      "key": "tax.income.salt_cap.floor",
+      "value": {
+        "single": 10000,
+        "mfj": 10000,
+        "mfs": 5000,
+        "hoh": 10000,
+        "qss": 10000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "sunsetting",
+      "sunset": "2029-12-31",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70120(a)-(b), IRC sec. 164(b)(7)(B)(iii) with sec. 164(b)(6)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Statute: the reduction cannot take the applicable limitation amount below $10,000. The mfs $5,000 floor follows from sec. 164(b)(6) allowing mfs half the applicable limitation amount; the statute does not state $5,000 in sec. 164(b)(7)(B)(iii) itself. PL 119-21 sets the 2026 amounts in the statute ($40,400 cap, $505,000 threshold); the cap is 101 percent of the prior year amount for 2027-2029 and the threshold is 101 percent of the prior year amount after 2026. For taxable years beginning after 2029 the cap reverts to $10,000 ($5,000 mfs) and the MAGI phasedown no longer applies. mfs gets half of each amount under IRC sec. 164(b)(6) and (7)(B)(i)."
+    },
+    {
+      "key": "tax.capital_gains.brackets",
+      "value": {
+        "single": [
+          {
+            "from": 0,
+            "rate": 0
+          },
+          {
+            "from": 49450,
+            "rate": 15
+          },
+          {
+            "from": 545500,
+            "rate": 20
+          }
+        ],
+        "mfj": [
+          {
+            "from": 0,
+            "rate": 0
+          },
+          {
+            "from": 98900,
+            "rate": 15
+          },
+          {
+            "from": 613700,
+            "rate": 20
+          }
+        ],
+        "mfs": [
+          {
+            "from": 0,
+            "rate": 0
+          },
+          {
+            "from": 49450,
+            "rate": 15
+          },
+          {
+            "from": 306850,
+            "rate": 20
+          }
+        ],
+        "hoh": [
+          {
+            "from": 0,
+            "rate": 0
+          },
+          {
+            "from": 66200,
+            "rate": 15
+          },
+          {
+            "from": 579600,
+            "rate": 20
+          }
+        ],
+        "qss": [
+          {
+            "from": 0,
+            "rate": 0
+          },
+          {
+            "from": 98900,
+            "rate": 15
+          },
+          {
+            "from": 613700,
+            "rate": 20
+          }
+        ]
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.03, maximum zero rate amount and maximum 15% rate amount table"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "'from' values are the source's maximum zero-rate and maximum 15%-rate amounts (taxable income). 'single' uses the 'All Other Individuals' row; qss uses the 'Married Individuals Filing Joint Returns and Surviving Spouse' row."
+    },
+    {
+      "key": "tax.capital_gains.niit_rate",
+      "value": 3.8,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 1411(a)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "tax.capital_gains.niit_threshold",
+      "value": {
+        "single": 200000,
+        "mfj": 250000,
+        "mfs": 125000,
+        "hoh": 200000,
+        "qss": 250000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 1411(b)(1)-(3)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not inflation indexed. Statute puts surviving spouses with joint filers ($250,000); mfs is one half of that."
+    },
+    {
+      "key": "tax.capital_gains.loss_deduction_limit",
+      "value": {
+        "single": 3000,
+        "mfj": 3000,
+        "mfs": 1500,
+        "hoh": 3000,
+        "qss": 3000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 1211(b)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not inflation indexed."
+    },
+    {
+      "key": "tax.credits.child_tax_credit.amount",
+      "value": 2200,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.05(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Statutory $2,200 (PL 119-21 sec. 70104) is indexed after 2025; the 2026 indexed amount stayed $2,200."
+    },
+    {
+      "key": "tax.credits.child_tax_credit.refundable_max",
+      "value": 1700,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.05(2)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.phaseout_threshold",
+      "value": {
+        "single": 200000,
+        "mfj": 400000,
+        "mfs": 200000,
+        "hoh": 200000,
+        "qss": 200000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 24(h)(3)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "$400,000 for a joint return, $200,000 in any other case (so qss is $200,000). Not indexed. Phase-out also reduces the credit for other dependents. PL 119-21 sec. 70104 made the sec. 24(h) rules permanent (struck the 'before January 1, 2026' end date)."
+    },
+    {
+      "key": "tax.credits.child_tax_credit.phaseout_rate",
+      "value": 5,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 24(b)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "$50 for each $1,000 (or fraction thereof) of MAGI over the threshold."
+    },
+    {
+      "key": "tax.credits.child_tax_credit.age_limit",
+      "value": 17,
+      "unit": "years",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 24(c)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Qualifying child must not have attained age 17 by the end of the year."
+    },
+    {
+      "key": "tax.credits.child_tax_credit.refundable_earned_income_threshold",
+      "value": 2500,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 24(h)(6), substituting into sec. 24(d)(1)(B)(i)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not indexed. PL 119-21 sec. 70104 made the sec. 24(h) rules permanent (struck the 'before January 1, 2026' end date)."
+    },
+    {
+      "key": "tax.credits.child_tax_credit.refundable_rate",
+      "value": 15,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 24(d)(1)(B)(i)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "15 percent of earned income over the threshold, limited to the refundable maximum per child. Taxpayers with three or more qualifying children may use the alternative Social Security tax computation in sec. 24(d)(1)(B)(ii)."
+    },
+    {
+      "key": "tax.credits.other_dependent_credit.amount",
+      "value": 500,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 24(h)(4)(A)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not indexed. PL 119-21 sec. 70104 made the sec. 24(h) rules permanent (struck the 'before January 1, 2026' end date)."
+    },
+    {
+      "key": "tax.charitable.non_itemizer_deduction",
+      "value": {
+        "single": 1000,
+        "mfj": 2000,
+        "mfs": 1000,
+        "hoh": 1000,
+        "qss": 1000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "pl-119-21",
+        "section": "Sec. 70424(a)-(b), amending IRC sec. 170(p)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Effective for taxable years beginning after December 31, 2025. Cash gifts to public charities only (not donor-advised funds or supporting organizations). $2,000 applies to a 'joint return'; other statuses get $1,000. Not indexed."
+    },
+    {
+      "key": "tax.kiddie.unearned_income_threshold",
+      "value": 2700,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "rp-2025-32",
+        "section": "Sec. 4.02 ($1,350) applied through IRC sec. 1(g)(4)(A)(ii)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Derived: net unearned income is unearned income minus $1,350 minus the greater of $1,350 or directly connected itemized deductions, so the kiddie tax can apply once unearned income exceeds 2 x $1,350 = $2,700. The 2026 Form 8615 was not available when this pack was verified; the 2025 form uses the same structure ($2,700 at 2025 amounts)."
+    },
+    {
+      "key": "payroll.social_security.wage_base",
+      "value": 184500,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "ssa-fr-2026",
+        "section": "Summary item (1) and 'OASDI Contribution and Benefit Base' section, 90 FR 49047 and 49050"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "payroll.social_security.employee_rate",
+      "value": 6.2,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 3101(a)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "payroll.medicare.employee_rate",
+      "value": 1.45,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 3101(b)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "payroll.additional_medicare.rate",
+      "value": 0.9,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 3101(b)(2)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "payroll.additional_medicare.threshold",
+      "value": {
+        "single": 200000,
+        "mfj": 250000,
+        "mfs": 125000,
+        "hoh": 200000,
+        "qss": 200000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 3101(b)(2)(A)-(C)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Not indexed. $250,000 for a joint return, half of that for mfs, $200,000 in any other case (qss included)."
+    },
+    {
+      "key": "payroll.self_employment.net_earnings_factor",
+      "value": 92.35,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "sch-se-2026",
+        "section": "Part I, lines 4a and 5b; statutory basis IRC sec. 1402(a)(12)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Equals 100 percent minus one-half of the combined sec. 1401(a) and (b) self-employment tax rates, per sec. 1402(a)(12)."
+    },
+    {
+      "key": "retirement.401k.elective_deferral_limit",
+      "value": 24500,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, 'Cost-of-Living Adjusted Limitations for 2026', sec. 402(g)(1) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Same $24,500 for 457(b) under sec. 457(e)(15) and for the TSP."
+    },
+    {
+      "key": "retirement.401k.catch_up_50",
+      "value": 8000,
+      "unit": "USD",
+      "applies_to": "age 50+",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, 'Cost-of-Living Adjusted Limitations for 2026', sec. 414(v)(2)(B)(i) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Plans other than SIMPLE plans. SIMPLE catch-up is $4,000 (or $3,850 for certain SIMPLE plans)."
+    },
+    {
+      "key": "retirement.401k.catch_up_60_63",
+      "value": 11250,
+      "unit": "USD",
+      "applies_to": "attains age 60, 61, 62 or 63 in 2026",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, 'Cost-of-Living Adjusted Limitations for 2026', sec. 414(v)(2)(E)(i) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "SIMPLE plans: $5,250 (sec. 414(v)(2)(E)(ii))."
+    },
+    {
+      "key": "retirement.401k.roth_catch_up_wage_threshold",
+      "value": 150000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, 'Cost-of-Living Adjusted Limitations for 2026', sec. 414(v)(7)(A) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "The Notice calls this the Roth catch-up wage threshold for 2025: 2025 wages above it mean 2026 catch-ups to the plan must be designated Roth."
+    },
+    {
+      "key": "retirement.simple.deferral_limit",
+      "value": 17000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, 'Cost-of-Living Adjusted Limitations for 2026', sec. 408(p)(2)(E)(i)(III) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Some SIMPLE plans qualify for the higher $18,100 limit under sec. 408(p)(2)(E)(i)(I) or (II)."
+    },
+    {
+      "key": "retirement.415c.annual_additions_limit",
+      "value": 72000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, 'Cost-of-Living Adjusted Limitations for 2026', sec. 415(c)(1)(A) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "retirement.compensation_limit",
+      "value": 360000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, 'Cost-of-Living Adjusted Limitations for 2026', sec. 401(a)(17) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Certain grandfathered governmental plans use $535,000."
+    },
+    {
+      "key": "retirement.ira.contribution_limit",
+      "value": 7500,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, sec. 219(b)(5)(A) paragraph (deductible amount)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "retirement.ira.catch_up_50",
+      "value": 1100,
+      "unit": "USD",
+      "applies_to": "age 50+ by year end",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, sec. 219(b)(5)(B)(ii) paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Now indexed (was $1,000 through 2025)."
+    },
+    {
+      "key": "retirement.ira.deduction_phaseout.covered",
+      "value": {
+        "single": {
+          "start": 81000,
+          "end": 91000
+        },
+        "mfj": {
+          "start": 129000,
+          "end": 149000
+        },
+        "mfs": {
+          "start": 0,
+          "end": 10000
+        },
+        "hoh": {
+          "start": 81000,
+          "end": 91000
+        }
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, paragraph beginning 'In light of the changes to the applicable amounts, under section 219(g)(2)(A)'"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "mfs range is not indexed. qss omitted: the Notice puts qualifying widow(er)s with joint filers for the starting amount, but the statutory phase-out width (IRC sec. 219(g)(2)(A)(ii)) is $20,000 only for a 'joint return', so the qss end point is not confirmed by a fetched source."
+    },
+    {
+      "key": "retirement.ira.deduction_phaseout.spouse_covered",
+      "value": {
+        "mfj": {
+          "start": 242000,
+          "end": 252000
+        }
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, sec. 219(g)(7)(A) paragraph and the 'In light of the changes...' paragraph"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Contributor not covered, spouse covered, filing jointly. For mfs the range is $0-$10,000 (statutory, not indexed) when either spouse is covered."
+    },
+    {
+      "key": "retirement.roth_ira.income_phaseout",
+      "value": {
+        "single": {
+          "start": 153000,
+          "end": 168000
+        },
+        "mfj": {
+          "start": 242000,
+          "end": 252000
+        },
+        "mfs": {
+          "start": 0,
+          "end": 10000
+        },
+        "hoh": {
+          "start": 153000,
+          "end": 168000
+        }
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "notice-2025-67",
+        "section": "Notice 2025-67, sec. 408A(c)(3)(A) paragraph (Roth IRA phase-out ranges)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "mfs range not indexed. qss omitted: Notice puts qualifying widow(er)s at the $242,000 starting amount, but sec. 408A(c)(3)(A)(ii) gives a $10,000 width only for joint returns and mfs ($15,000 otherwise), so the qss end point is not confirmed by a fetched source."
+    },
+    {
+      "key": "retirement.ira.phaseout_rounding",
+      "value": 10,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 219(g)(2)(C); applied to Roth by sec. 408A(c)(3)(A) (last sentence)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Statute rounds the reduction amount down to the next lowest $10, which means the allowed contribution or deduction is effectively rounded up to a multiple of $10."
+    },
+    {
+      "key": "retirement.ira.phaseout_minimum",
+      "value": 200,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 219(g)(2)(B); applied to Roth by sec. 408A(c)(3)(A) (last sentence)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Limit is not reduced below $200 unless it is reduced to zero."
+    },
+    {
+      "key": "retirement.rmd.start_age",
+      "value": [
+        {
+          "born_from": 1950,
+          "born_to": 1950,
+          "age": 72
+        },
+        {
+          "born_from": 1951,
+          "born_to": 1958,
+          "age": 73
+        },
+        {
+          "born_from": 1960,
+          "born_to": null,
+          "age": 75
+        }
+      ],
+      "unit": "years",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "cfr-1.401a9-2",
+        "section": "26 CFR 1.401(a)(9)-2(b)(2)(iii), (iv), (vi); 26 U.S.C. 401(a)(9)(C)(v)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Birth year 1959 omitted on purpose: the regulation reserves paragraph (b)(2)(v), and the statute is ambiguous (1959 births fall under both 401(a)(9)(C)(v)(I), age 73, and (II), age 75). Births before July 1, 1949 use age 70 1/2 and July 1, 1949 to 1950 use 72 (1.401(a)(9)-2(b)(2)(ii)-(iii)); 1949 is omitted because the split falls mid-year."
+    },
+    {
+      "key": "retirement.rmd.uniform_lifetime_table",
+      "value": [
+        {
+          "age": 72,
+          "period": 27.4
+        },
+        {
+          "age": 73,
+          "period": 26.5
+        },
+        {
+          "age": 74,
+          "period": 25.5
+        },
+        {
+          "age": 75,
+          "period": 24.6
+        },
+        {
+          "age": 76,
+          "period": 23.7
+        },
+        {
+          "age": 77,
+          "period": 22.9
+        },
+        {
+          "age": 78,
+          "period": 22.0
+        },
+        {
+          "age": 79,
+          "period": 21.1
+        },
+        {
+          "age": 80,
+          "period": 20.2
+        },
+        {
+          "age": 81,
+          "period": 19.4
+        },
+        {
+          "age": 82,
+          "period": 18.5
+        },
+        {
+          "age": 83,
+          "period": 17.7
+        },
+        {
+          "age": 84,
+          "period": 16.8
+        },
+        {
+          "age": 85,
+          "period": 16.0
+        },
+        {
+          "age": 86,
+          "period": 15.2
+        },
+        {
+          "age": 87,
+          "period": 14.4
+        },
+        {
+          "age": 88,
+          "period": 13.7
+        },
+        {
+          "age": 89,
+          "period": 12.9
+        },
+        {
+          "age": 90,
+          "period": 12.2
+        },
+        {
+          "age": 91,
+          "period": 11.5
+        },
+        {
+          "age": 92,
+          "period": 10.8
+        },
+        {
+          "age": 93,
+          "period": 10.1
+        },
+        {
+          "age": 94,
+          "period": 9.5
+        },
+        {
+          "age": 95,
+          "period": 8.9
+        },
+        {
+          "age": 96,
+          "period": 8.4
+        },
+        {
+          "age": 97,
+          "period": 7.8
+        },
+        {
+          "age": 98,
+          "period": 7.3
+        },
+        {
+          "age": 99,
+          "period": 6.8
+        },
+        {
+          "age": 100,
+          "period": 6.4
+        },
+        {
+          "age": 101,
+          "period": 6.0
+        },
+        {
+          "age": 102,
+          "period": 5.6
+        },
+        {
+          "age": 103,
+          "period": 5.2
+        },
+        {
+          "age": 104,
+          "period": 4.9
+        },
+        {
+          "age": 105,
+          "period": 4.6
+        },
+        {
+          "age": 106,
+          "period": 4.3
+        },
+        {
+          "age": 107,
+          "period": 4.1
+        },
+        {
+          "age": 108,
+          "period": 3.9
+        },
+        {
+          "age": 109,
+          "period": 3.7
+        },
+        {
+          "age": 110,
+          "period": 3.5
+        },
+        {
+          "age": 111,
+          "period": 3.4
+        },
+        {
+          "age": 112,
+          "period": 3.3
+        },
+        {
+          "age": 113,
+          "period": 3.1
+        },
+        {
+          "age": 114,
+          "period": 3.0
+        },
+        {
+          "age": 115,
+          "period": 2.9
+        },
+        {
+          "age": 116,
+          "period": 2.8
+        },
+        {
+          "age": 117,
+          "period": 2.7
+        },
+        {
+          "age": 118,
+          "period": 2.5
+        },
+        {
+          "age": 119,
+          "period": 2.3
+        },
+        {
+          "age": 120,
+          "period": 2.0
+        }
+      ],
+      "unit": "years",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "cfr-1.401a9-9",
+        "section": "26 CFR 1.401(a)(9)-9(c), Table 2 to Paragraph (c)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "The age 120 row is '120+' in the source and applies to ages 120 and older. Table applies to distribution calendar years beginning on or after January 1, 2022 (paragraph (f))."
+    },
+    {
+      "key": "social_security.cola",
+      "value": 2.8,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "ssa-fr-2026",
+        "section": "Summary, 90 FR 49047; cost-of-living increase discussion, 90 FR 49048"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Increase effective for December 2025 benefits, payable starting January 2026."
+    },
+    {
+      "key": "social_security.full_retirement_age",
+      "value": [
+        {
+          "born_from": null,
+          "born_to": 1937,
+          "months": 780
+        },
+        {
+          "born_from": 1938,
+          "born_to": 1938,
+          "months": 782
+        },
+        {
+          "born_from": 1939,
+          "born_to": 1939,
+          "months": 784
+        },
+        {
+          "born_from": 1940,
+          "born_to": 1940,
+          "months": 786
+        },
+        {
+          "born_from": 1941,
+          "born_to": 1941,
+          "months": 788
+        },
+        {
+          "born_from": 1942,
+          "born_to": 1942,
+          "months": 790
+        },
+        {
+          "born_from": 1943,
+          "born_to": 1954,
+          "months": 792
+        },
+        {
+          "born_from": 1955,
+          "born_to": 1955,
+          "months": 794
+        },
+        {
+          "born_from": 1956,
+          "born_to": 1956,
+          "months": 796
+        },
+        {
+          "born_from": 1957,
+          "born_to": 1957,
+          "months": 798
+        },
+        {
+          "born_from": 1958,
+          "born_to": 1958,
+          "months": 800
+        },
+        {
+          "born_from": 1959,
+          "born_to": 1959,
+          "months": 802
+        },
+        {
+          "born_from": 1960,
+          "born_to": null,
+          "months": 804
+        }
+      ],
+      "unit": "months",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "ssa-act-216l",
+        "section": "Social Security Act sec. 216(l)(1)-(3), 42 U.S.C. 416(l)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Derived from the statute, which keys on the calendar year the person attains early retirement age 62: 65 if before 2000; 65 + 2 months per year for 2000-2004; 66 for 2005-2016; 66 + 2 months per year for 2017-2021; 67 after 2021. Birth year = year of attaining 62 minus 62. SSA treats a person as attaining an age the day before the birthday, so people born on January 1 follow the prior birth year's row; that rule was not checked against a fetched source in this pack (SSA pages blocked automated access)."
+    },
+    {
+      "key": "social_security.earnings_test.under_fra",
+      "value": 24480,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "ssa-fr-2026",
+        "section": "'Retirement Earnings Test Exempt Amounts', Lower Exempt Amount, 90 FR 49050"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "$2,040 a month. Higher amount for the year a beneficiary reaches FRA is $65,160 ($5,430 a month)."
+    },
+    {
+      "key": "social_security.quarter_of_coverage",
+      "value": 1890,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "official",
+      "source": {
+        "ref": "ssa-fr-2026",
+        "section": "Summary item (5), 90 FR 49048; detail in 'Quarter of Coverage Amount' section"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11"
+    },
+    {
+      "key": "tax.estimated.penalty_threshold",
+      "value": 1000,
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 6654(e)(1)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "No penalty if tax shown on the return, minus withholding (sec. 31 credit), is under $1,000. IRC sec. 6654 is not inflation indexed."
+    },
+    {
+      "key": "tax.estimated.safe_harbor_current_year",
+      "value": 90,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 6654(d)(1)(B)(i)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "IRC sec. 6654 is not inflation indexed."
+    },
+    {
+      "key": "tax.estimated.safe_harbor_prior_year",
+      "value": 100,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 6654(d)(1)(B)(ii)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "IRC sec. 6654 is not inflation indexed."
+    },
+    {
+      "key": "tax.estimated.safe_harbor_prior_year_high_income",
+      "value": 110,
+      "unit": "percent",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 6654(d)(1)(C)(i)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "IRC sec. 6654 is not inflation indexed."
+    },
+    {
+      "key": "tax.estimated.high_income_agi",
+      "value": {
+        "single": 150000,
+        "mfj": 150000,
+        "mfs": 75000,
+        "hoh": 150000,
+        "qss": 150000
+      },
+      "unit": "USD",
+      "effective_from": "2026-01-01",
+      "effective_to": "2026-12-31",
+      "status": "statutory_fixed",
+      "source": {
+        "ref": "irc",
+        "section": "IRC sec. 6654(d)(1)(C)(i)-(ii)"
+      },
+      "verified_by": "arthashala-maintainers",
+      "verified_on": "2026-12-11",
+      "notes": "Measured on prior-year AGI. Same $150,000 for joint filers; $75,000 for married filing separately. IRC sec. 6654 is not inflation indexed."
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "$comment": "Every rule key the app may read. Packs supply values; lessons and calculators reference keys only. Value types: money, percent (percentage points, e.g. 6.2), number, years, money_by_status, percent_by_status, range_by_status ({start,end} money per status), brackets_by_status (array of {from, rate} per status, from = taxable income where the rate begins), table (array of row objects described in 'columns'). Filing statuses: single, mfj, mfs, hoh, qss.",
+  "keys": [
+    {
+      "key": "tax.income.brackets",
+      "type": "brackets_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Ordinary income tax brackets"
+    },
+    {
+      "key": "tax.income.standard_deduction",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Standard deduction"
+    },
+    {
+      "key": "tax.income.additional_standard_deduction.married",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Additional standard deduction (65+ or blind), married filers and surviving spouses, per condition"
+    },
+    {
+      "key": "tax.income.additional_standard_deduction.unmarried",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Additional standard deduction (65+ or blind), single and head of household, per condition"
+    },
+    {
+      "key": "tax.income.dependent_standard_deduction.minimum",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Standard deduction floor for someone claimed as a dependent"
+    },
+    {
+      "key": "tax.income.dependent_standard_deduction.earned_income_addon",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Amount added to a dependent's earned income for their standard deduction"
+    },
+    {
+      "key": "tax.income.personal_exemption",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Personal exemption amount"
+    },
+    {
+      "key": "tax.income.senior_deduction.amount",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Senior deduction per qualifying person age 65+"
+    },
+    {
+      "key": "tax.income.senior_deduction.phaseout_threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Senior deduction phase-out begins above this MAGI"
+    },
+    {
+      "key": "tax.income.senior_deduction.phaseout_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.income",
+      "label": "Senior deduction reduction per dollar of MAGI over the threshold"
+    },
+    {
+      "key": "tax.income.tips_deduction.cap",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Qualified tips deduction maximum per return"
+    },
+    {
+      "key": "tax.income.tips_deduction.phaseout_threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Qualified tips deduction phase-out begins above this MAGI"
+    },
+    {
+      "key": "tax.income.tips_deduction.phaseout_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.income",
+      "label": "Tips deduction reduction rate over the threshold (per dollar)"
+    },
+    {
+      "key": "tax.income.overtime_deduction.cap",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Qualified overtime deduction maximum"
+    },
+    {
+      "key": "tax.income.overtime_deduction.phaseout_threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Qualified overtime deduction phase-out begins above this MAGI"
+    },
+    {
+      "key": "tax.income.overtime_deduction.phaseout_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.income",
+      "label": "Overtime deduction reduction rate over the threshold (per dollar)"
+    },
+    {
+      "key": "tax.income.car_loan_interest.cap",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Qualified passenger vehicle loan interest deduction maximum"
+    },
+    {
+      "key": "tax.income.car_loan_interest.phaseout_threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "Car loan interest deduction phase-out begins above this MAGI"
+    },
+    {
+      "key": "tax.income.car_loan_interest.phaseout_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.income",
+      "label": "Car loan interest deduction reduction rate over the threshold (per dollar)"
+    },
+    {
+      "key": "tax.income.salt_cap.amount",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "State and local tax (SALT) deduction cap"
+    },
+    {
+      "key": "tax.income.salt_cap.phaseout_threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "SALT cap reduction begins above this MAGI"
+    },
+    {
+      "key": "tax.income.salt_cap.phaseout_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.income",
+      "label": "SALT cap reduction rate over the threshold"
+    },
+    {
+      "key": "tax.income.salt_cap.floor",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.income",
+      "label": "SALT cap cannot be reduced below this amount"
+    },
+    {
+      "key": "tax.capital_gains.brackets",
+      "type": "brackets_by_status",
+      "unit": "USD",
+      "family": "tax.capital_gains",
+      "label": "Long-term capital gains and qualified dividend rate thresholds (0/15/20)"
+    },
+    {
+      "key": "tax.capital_gains.niit_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.capital_gains",
+      "label": "Net investment income tax rate"
+    },
+    {
+      "key": "tax.capital_gains.niit_threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.capital_gains",
+      "label": "Net investment income tax MAGI threshold"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.amount",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.credits",
+      "label": "Child tax credit per qualifying child"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.refundable_max",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.credits",
+      "label": "Refundable portion (additional child tax credit) maximum per child"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.phaseout_threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.credits",
+      "label": "Child tax credit phase-out begins above this MAGI"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.phaseout_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.credits",
+      "label": "Credit reduction per dollar of MAGI over threshold ($50 per $1,000 = 5)"
+    },
+    {
+      "key": "tax.credits.other_dependent_credit.amount",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.credits",
+      "label": "Credit for other dependents per dependent"
+    },
+    {
+      "key": "tax.kiddie.unearned_income_threshold",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.kiddie",
+      "label": "Child's unearned income above which the kiddie tax can apply"
+    },
+    {
+      "key": "payroll.social_security.wage_base",
+      "type": "money",
+      "unit": "USD",
+      "family": "payroll",
+      "label": "Social Security (OASDI) taxable wage base"
+    },
+    {
+      "key": "payroll.social_security.employee_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "payroll",
+      "label": "OASDI tax rate, employee share"
+    },
+    {
+      "key": "payroll.medicare.employee_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "payroll",
+      "label": "Medicare (HI) tax rate, employee share"
+    },
+    {
+      "key": "payroll.additional_medicare.rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "payroll",
+      "label": "Additional Medicare tax rate"
+    },
+    {
+      "key": "payroll.additional_medicare.threshold",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "payroll",
+      "label": "Additional Medicare tax wage threshold"
+    },
+    {
+      "key": "payroll.self_employment.net_earnings_factor",
+      "type": "percent",
+      "unit": "percent",
+      "family": "payroll",
+      "label": "Share of net self-employment profit subject to SE tax"
+    },
+    {
+      "key": "retirement.401k.elective_deferral_limit",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Elective deferral limit for 401(k), 403(b), governmental 457(b) and TSP"
+    },
+    {
+      "key": "retirement.401k.catch_up_50",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Catch-up contribution, age 50 and over"
+    },
+    {
+      "key": "retirement.401k.catch_up_60_63",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Higher catch-up contribution, ages 60 through 63"
+    },
+    {
+      "key": "retirement.401k.roth_catch_up_wage_threshold",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Prior-year FICA wages above which catch-ups must be Roth"
+    },
+    {
+      "key": "retirement.simple.deferral_limit",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "SIMPLE plan deferral limit"
+    },
+    {
+      "key": "retirement.415c.annual_additions_limit",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Defined contribution annual additions limit (415(c))"
+    },
+    {
+      "key": "retirement.compensation_limit",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Annual compensation limit (401(a)(17))"
+    },
+    {
+      "key": "retirement.ira.contribution_limit",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "IRA contribution limit"
+    },
+    {
+      "key": "retirement.ira.catch_up_50",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "IRA catch-up, age 50 and over"
+    },
+    {
+      "key": "retirement.ira.deduction_phaseout.covered",
+      "type": "range_by_status",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Traditional IRA deduction phase-out when the contributor is covered by a workplace plan"
+    },
+    {
+      "key": "retirement.ira.deduction_phaseout.spouse_covered",
+      "type": "range_by_status",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Traditional IRA deduction phase-out when only the spouse is covered (mfj)"
+    },
+    {
+      "key": "retirement.roth_ira.income_phaseout",
+      "type": "range_by_status",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Roth IRA contribution phase-out range"
+    },
+    {
+      "key": "retirement.rmd.start_age",
+      "type": "table",
+      "unit": "years",
+      "family": "retirement",
+      "label": "Required beginning age by birth year",
+      "columns": [
+        "born_from",
+        "born_to",
+        "age"
+      ]
+    },
+    {
+      "key": "retirement.rmd.uniform_lifetime_table",
+      "type": "table",
+      "unit": "years",
+      "family": "retirement",
+      "label": "Uniform Lifetime Table distribution periods",
+      "columns": [
+        "age",
+        "period"
+      ]
+    },
+    {
+      "key": "social_security.cola",
+      "type": "percent",
+      "unit": "percent",
+      "family": "social_security",
+      "label": "Cost-of-living adjustment applied to benefits for this year"
+    },
+    {
+      "key": "social_security.full_retirement_age",
+      "type": "table",
+      "unit": "months",
+      "family": "social_security",
+      "label": "Full retirement age by birth year (in months)",
+      "columns": [
+        "born_from",
+        "born_to",
+        "months"
+      ]
+    },
+    {
+      "key": "social_security.earnings_test.under_fra",
+      "type": "money",
+      "unit": "USD",
+      "family": "social_security",
+      "label": "Annual earnings test exempt amount, under full retirement age all year"
+    },
+    {
+      "key": "social_security.quarter_of_coverage",
+      "type": "money",
+      "unit": "USD",
+      "family": "social_security",
+      "label": "Earnings needed for one quarter of coverage"
+    },
+    {
+      "key": "benchmarks.emergency_fund.months_min",
+      "type": "number",
+      "unit": "months",
+      "family": "benchmarks",
+      "label": "Emergency fund, lower conventional target"
+    },
+    {
+      "key": "benchmarks.emergency_fund.months_max",
+      "type": "number",
+      "unit": "months",
+      "family": "benchmarks",
+      "label": "Emergency fund, upper conventional target"
+    },
+    {
+      "key": "benchmarks.housing_ratio.max",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "Housing cost to gross income, conventional ceiling"
+    },
+    {
+      "key": "benchmarks.debt_to_income.max",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "Total debt payments to gross income, conventional ceiling"
+    },
+    {
+      "key": "benchmarks.savings_rate.target",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "Savings rate, conventional target"
+    },
+    {
+      "key": "benchmarks.current_ratio.min",
+      "type": "number",
+      "unit": "ratio",
+      "family": "benchmarks",
+      "label": "Liquid assets to current liabilities, conventional floor"
+    },
+    {
+      "key": "benchmarks.budget.needs",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "50/30/20 method: needs share"
+    },
+    {
+      "key": "benchmarks.budget.wants",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "50/30/20 method: wants share"
+    },
+    {
+      "key": "benchmarks.budget.savings",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "50/30/20 method: savings share"
+    },
+    {
+      "key": "benchmarks.retirement.replacement_ratio_min",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "Income replacement ratio, lower conventional range"
+    },
+    {
+      "key": "benchmarks.retirement.replacement_ratio_max",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "Income replacement ratio, upper conventional range"
+    },
+    {
+      "key": "benchmarks.retirement.withdrawal_rate_reference",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "Commonly cited initial withdrawal rate (a research reference, not a rule)"
+    },
+    {
+      "key": "benchmarks.assumptions.inflation",
+      "type": "percent",
+      "unit": "percent",
+      "family": "benchmarks",
+      "label": "Default long-run inflation assumption"
+    },
+    {
+      "key": "tax.capital_gains.loss_deduction_limit",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.capital_gains",
+      "label": "Maximum net capital loss deductible against ordinary income per year"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.age_limit",
+      "type": "number",
+      "unit": "years",
+      "family": "tax.credits",
+      "label": "A qualifying child must be under this age at year end"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.refundable_earned_income_threshold",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.credits",
+      "label": "Earned income above which the refundable child tax credit begins"
+    },
+    {
+      "key": "tax.credits.child_tax_credit.refundable_rate",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.credits",
+      "label": "Refundable child tax credit as a percent of earned income over the threshold"
+    },
+    {
+      "key": "tax.charitable.non_itemizer_deduction",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.charitable",
+      "label": "Charitable deduction available to taxpayers who do not itemize"
+    },
+    {
+      "key": "retirement.ira.phaseout_rounding",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Reduced IRA deduction or Roth contribution limit is rounded up to a multiple of this amount"
+    },
+    {
+      "key": "retirement.ira.phaseout_minimum",
+      "type": "money",
+      "unit": "USD",
+      "family": "retirement",
+      "label": "Minimum reduced IRA deduction or Roth contribution limit when not fully phased out"
+    },
+    {
+      "key": "tax.estimated.penalty_threshold",
+      "type": "money",
+      "unit": "USD",
+      "family": "tax.estimated",
+      "label": "Balance due below which no underpayment penalty applies"
+    },
+    {
+      "key": "tax.estimated.safe_harbor_current_year",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.estimated",
+      "label": "Share of current-year tax that payments must cover for safe harbor"
+    },
+    {
+      "key": "tax.estimated.safe_harbor_prior_year",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.estimated",
+      "label": "Share of prior-year tax that payments must cover for safe harbor"
+    },
+    {
+      "key": "tax.estimated.safe_harbor_prior_year_high_income",
+      "type": "percent",
+      "unit": "percent",
+      "family": "tax.estimated",
+      "label": "Prior-year share required when prior-year AGI exceeds the high-income threshold"
+    },
+    {
+      "key": "tax.estimated.high_income_agi",
+      "type": "money_by_status",
+      "unit": "USD",
+      "family": "tax.estimated",
+      "label": "Prior-year AGI above which the higher prior-year safe harbor applies"
+    }
+  ]
+}

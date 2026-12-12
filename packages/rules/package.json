@@ -1,0 +1,17 @@
+{
+  "name": "@arthashala/rules",
+  "version": "0.1.0",
+  "description": "Rule pack schema, resolver and cited rule packs (pack data is CC0-1.0).",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./registry.json": "./registry.json",
+    "./packs/*": "./packs/*"
+  },
+  "dependencies": {
+    "@arthashala/engine": "workspace:*",
+    "valibot": "1.6.0"
+  },
+  "devDependencies": { "@valibot/to-json-schema": "1.8.1" }
+}
