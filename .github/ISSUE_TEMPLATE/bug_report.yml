@@ -1,0 +1,63 @@
+name: Bug report
+description: Something in the app or the tooling does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Do not include real financial data, names or account numbers.** Use made-up numbers that reproduce the problem.
+        Security problems go through private reporting (Security tab), not here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open calculator ...
+        2. Enter ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Page, lesson or calculator
+      placeholder: "#/calculators/debt.payoff.planner"
+  - type: input
+    id: build
+    attributes:
+      label: Build hash or version
+      description: Shown on the "Verify this build" page.
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Edge, Firefox, Safari, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How are you running it?
+      options:
+        - In a browser tab
+        - Installed (home screen or desktop app)
+        - Docker image
+        - Local dev server
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and device
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots (with sample data only) or console errors.

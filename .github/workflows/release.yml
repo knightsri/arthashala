@@ -1,0 +1,84 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      CI: true
+      TZ: UTC
+      GIT_TAG: ${{ github.ref_name }}
+      GIT_COMMIT: ${{ github.sha }}
+      BUILD_CHANNEL: release
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.1.2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm test
+
+      - name: Build
+        run: |
+          echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
+          export SOURCE_DATE_EPOCH="$(git log -1 --format=%ct)"
+          pnpm build
+
+      - name: Package and hash
+        run: node scripts/hash-dist.mjs
+
+      - name: SBOM
+        run: pnpm sbom
+
+      - name: Release notes from CHANGELOG
+        run: |
+          version="${GIT_TAG#v}"
+          awk -v v="$version" '
+            $0 ~ "^## \\[" v "\\]" { found = 1; next }
+            found && /^## \[/ { exit }
+            found { print }
+          ' CHANGELOG.md > notes.md
+          if [ ! -s notes.md ]; then
+            echo "::error::No CHANGELOG.md section found for ${version}."
+            exit 1
+          fi
+          {
+            echo
+            echo "## Verify this release"
+            echo
+            echo "SHA-256 of the release archive (also in SHA256SUMS):"
+            echo
+            echo '```'
+            cat release/SHA256SUMS
+            echo '```'
+            echo
+            echo "Build content hash, shown on the app's \"Verify this build\" page:"
+            echo
+            echo '```'
+            node -e 'globalThis.__ARTHASHALA_BUILD__=null;eval(require("fs").readFileSync("apps/web/dist/build-hash.js","utf8"));console.log(globalThis.__ARTHASHALA_BUILD__.hash)'
+            echo '```'
+            echo
+            echo "Rebuild from this tag with Docker and compare; see the README section \"Verifying a release\"."
+          } >> notes.md
+
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GIT_TAG" \
+            "release/arthashala-${GIT_TAG}.tar.gz" \
+            release/SHA256SUMS \
+            release/sbom.cdx.json \
+            --title "Arthashala ${GIT_TAG}" \
+            --notes-file notes.md \
+            --verify-tag

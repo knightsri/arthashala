@@ -1,0 +1,40 @@
+name: Lesson feedback
+description: Something in a lesson, quiz or glossary entry is unclear, wrong or could be better.
+labels: ["content"]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson id or title
+      placeholder: a3-future-and-present-value
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of feedback
+      options:
+        - Factual error
+        - Unclear explanation
+        - Quiz question or answer problem
+        - Glossary term missing or wrong
+        - Broken calculator link or example
+        - Accessibility or reading level
+        - Sounds like advice or a product recommendation
+        - Suggestion
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: The passage
+      description: Quote the sentence or section you mean.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What would be better?
+      description: For factual errors about law or program rules, include a primary source link (IRS, SSA, CFPB, FTC, SEC, FINRA, studentaid.gov, Medicare.gov, investor.gov). Law-derived numbers come from rule packs; report those with the Rule value template.
+    validations:
+      required: true

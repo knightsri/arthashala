@@ -1,0 +1,85 @@
+name: Rule value (missing or wrong)
+description: Report a missing, wrong or outdated law-derived value in a rule pack, with its primary source.
+title: "[rule] <key> (<pack>/<year>)"
+labels: ["rules"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Rule values must come from a **primary source**: IRS revenue procedures, notices or news releases; the U.S. Code or public law; Treasury regulations (eCFR); SSA; CMS; HHS. Articles and blogs can help you find a value but cannot be the citation. Please do not submit values from memory.
+  - type: input
+    id: key
+    attributes:
+      label: Rule key
+      description: From packages/rules/registry.json, or a proposed new key.
+      placeholder: retirement.ira.contribution_limit
+    validations:
+      required: true
+  - type: dropdown
+    id: pack
+    attributes:
+      label: Pack
+      options:
+        - us-federal/2026
+        - us-federal/2027
+        - us-federal (new year)
+        - benchmarks
+        - us-states (new or existing state pack)
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is the problem?
+      options:
+        - Value is missing
+        - Value is wrong
+        - Value is outdated or superseded
+        - Filing status or row is missing
+        - Source citation is wrong or broken
+        - New key needed
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: Current value in the pack
+      placeholder: Leave blank if missing.
+  - type: input
+    id: proposed
+    attributes:
+      label: Correct value
+      description: Include units and filing statuses where they apply.
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Primary source URL
+      placeholder: https://www.irs.gov/pub/irs-drop/...
+    validations:
+      required: true
+  - type: input
+    id: source_section
+    attributes:
+      label: Section, table or page in the source
+      placeholder: "Sec. 3.01, Table 1"
+    validations:
+      required: true
+  - type: input
+    id: effective
+    attributes:
+      label: Effective dates
+      placeholder: 2027-01-01 to 2027-12-31
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I read the value in the primary source myself; it is not from memory, a blog or a news article.
+          required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Anything that makes the value partial, derived or status-specific.
