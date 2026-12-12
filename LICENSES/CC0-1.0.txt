@@ -1,0 +1,27 @@
+Creative Commons CC0 1.0 Universal Public Domain Dedication
+SPDX-License-Identifier: CC0-1.0
+
+Applies to: rule pack data under packages/rules/packs/ (federal, state and
+benchmark packs) in the Arthashala repository.
+
+To the extent possible under law, the Arthashala contributors have
+waived all copyright and related or neighboring rights to the rule pack
+data. The binding legal text is the canonical legal code published by
+Creative Commons:
+
+    https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Plain-language summary: https://creativecommons.org/publicdomain/zero/1.0/
+
+You may copy, modify, distribute and use the data, even for commercial
+purposes, without asking permission. Attribution is appreciated but not
+required. The dedication does not cover the underlying government
+publications that the data cites; those are the source of record and
+remain subject to their own terms.
+
+The data is provided as is, without warranties of any kind. Rule values
+are transcribed from public sources and may contain errors; always check
+the cited source.
+
+If this notice and the canonical legal code ever differ, the canonical
+legal code governs.

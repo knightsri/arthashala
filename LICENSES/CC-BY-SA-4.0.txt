@@ -1,0 +1,28 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+Applies to: the contents of content/ (lessons, glossary and teaching cases)
+in the Arthashala repository.
+
+Copyright 2026 Arthashala contributors.
+
+This material is licensed under the Creative Commons
+Attribution-ShareAlike 4.0 International Public License. The binding
+legal text is the canonical legal code published by Creative Commons:
+
+    https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+Plain-language summary: https://creativecommons.org/licenses/by-sa/4.0/
+
+The summary is not a substitute for the license. In short, you may share
+and adapt the material for any purpose, including commercially, as long
+as you give appropriate credit, provide a link to the license, indicate
+if changes were made, and distribute your contributions under the same
+license. You may not apply legal terms or technological measures that
+legally restrict others from doing anything the license permits.
+
+Attribution for reuse: "Arthashala contributors, <title of lesson or
+file>, CC BY-SA 4.0", with a link to the source repository.
+
+If this notice and the canonical legal code ever differ, the canonical
+legal code governs.

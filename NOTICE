@@ -1,0 +1,17 @@
+Arthashala - A school of Wealth
+Copyright 2026 Arthashala contributors
+
+This product includes software developed by the Arthashala contributors
+and licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Lesson content, glossary and teaching cases in content/ are licensed
+under CC BY-SA 4.0 (see LICENSES/CC-BY-SA-4.0.txt).
+
+Rule pack data in packages/rules/packs/ is dedicated to the public domain
+under CC0 1.0 (see LICENSES/CC0-1.0.txt).
+
+The name "Arthashala" and the Arthashala logo are not licensed under any
+of the above. See TRADEMARKS.md.
+
+Third-party packages bundled into the built app keep their own licenses.
+The software bill of materials published with each release lists them.
