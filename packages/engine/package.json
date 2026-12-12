@@ -1,0 +1,9 @@
+{
+  "name": "@arthashala/engine",
+  "version": "0.1.0",
+  "description": "Deterministic personal finance calculation engine with exact decimal money math. No UI, storage or network.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": { "decimal.js": "10.6.0" }
+}
