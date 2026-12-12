@@ -31,7 +31,7 @@ All work runs through Docker; the pnpm forms are equivalent inside the container
 | Browser tests incl. accessibility and network silence | `docker compose run --rm --build e2e` | `pnpm build && pnpm test:e2e` |
 | Release build | `docker compose run --rm --build build` | `pnpm build` |
 | Reproducibility check | `docker compose run --rm --build repro` | `pnpm repro` |
-| SBOM and license check | | `pnpm sbom && pnpm licenses` |
+| SBOM and license check | | `pnpm run sbom && pnpm run licenses` |
 
 Before opening a pull request, the `test` and `e2e` services must pass.
 

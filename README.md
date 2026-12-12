@@ -77,7 +77,7 @@ pnpm build             # static build in apps/web/dist
 pnpm preview           # serve the build locally
 pnpm exec playwright install chromium && pnpm test:e2e
 pnpm repro             # build twice and compare hashes
-pnpm sbom && pnpm licenses
+pnpm run sbom && pnpm run licenses
 ```
 
 ## Repository layout

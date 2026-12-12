@@ -38,7 +38,7 @@ jobs:
         run: node scripts/hash-dist.mjs
 
       - name: SBOM
-        run: pnpm sbom
+        run: pnpm run sbom
 
       - name: Release notes from CHANGELOG
         run: |
