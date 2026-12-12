@@ -1,0 +1,12 @@
+{
+  "name": "@arthashala/calculators",
+  "version": "0.1.0",
+  "description": "Calculator modules: manifests, logic and golden tests.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": { ".": "./index.ts" },
+  "dependencies": {
+    "@arthashala/engine": "workspace:*",
+    "@arthashala/rules": "workspace:*"
+  }
+}

@@ -1,0 +1,1 @@
+{ "source": "Hand computation: 120 + 75 + 66.67.", "cases": [ { "name": "Default", "year": 2026, "inputs": {}, "expect": { "monthly_total": "261.67" }, "tolerance": 0.01 } ] }

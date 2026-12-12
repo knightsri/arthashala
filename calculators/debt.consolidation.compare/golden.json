@@ -1,0 +1,3 @@
+{ "source": "Zero-rate check: fee is the only cost of the loan.", "cases": [
+  { "name": "Zero rates", "year": 2026, "inputs": { "debts": [ { "name": "A", "balance": 1000, "rate": 0, "min_payment": 100 } ], "loan_rate": 0, "loan_term_months": 10, "origination_fee_pct": 5 }, "expect": { "current_interest": "0", "loan_cost": "50", "loan_payment": "105", "difference": "-50" } }
+] }

@@ -1,0 +1,3 @@
+{ "source": "Hand computation.", "cases": [
+  { "name": "Zero return", "year": 2026, "inputs": { "target": 100000, "current_savings": 10000, "years": 10, "annual_return": 0, "annual_contribution": 5000 }, "expect": { "projected": "60000", "gap": "40000", "extra_annual": "4000" } }
+] }

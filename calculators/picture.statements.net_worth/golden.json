@@ -1,0 +1,1 @@
+{ "source": "Hand computation: assets minus liabilities.", "cases": [ { "name": "Default household", "year": 2026, "inputs": {}, "expect": { "net_worth": "31600", "total_assets": "65200", "total_liabilities": "33600", "liquid": "13200" } } ] }

@@ -1,0 +1,40 @@
+import type { Calculator } from './framework.ts';
+import { calculator as planningGoalsPlanner } from './planning.goals.planner/index.ts';
+import { calculator as planningGoalsPriority } from './planning.goals.priority/index.ts';
+import { calculator as tvmCashflowNpvIrr } from './tvm.cashflow.npv_irr/index.ts';
+import { calculator as tvmCoreSolver } from './tvm.core.solver/index.ts';
+import { calculator as tvmInflationImpact } from './tvm.inflation.impact/index.ts';
+import { calculator as tvmInflationRealReturn } from './tvm.inflation.real_return/index.ts';
+import { calculator as tvmRulesRuleOf72 } from './tvm.rules.rule_of_72/index.ts';
+import { calculator as pictureRatiosDashboard } from './picture.ratios.dashboard/index.ts';
+import { calculator as pictureSnapshotsTracker } from './picture.snapshots.tracker/index.ts';
+import { calculator as pictureStatementsCashFlow } from './picture.statements.cash_flow/index.ts';
+import { calculator as pictureStatementsNetWorth } from './picture.statements.net_worth/index.ts';
+import { calculator as budgetImportBankCsv } from './budget.import.bank_csv/index.ts';
+import { calculator as budgetPlanBuilder } from './budget.plan.builder/index.ts';
+import { calculator as budgetReserveEmergencyFund } from './budget.reserve.emergency_fund/index.ts';
+import { calculator as budgetReserveSinkingFunds } from './budget.reserve.sinking_funds/index.ts';
+import { calculator as debtConsolidationCompare } from './debt.consolidation.compare/index.ts';
+import { calculator as debtLoanAmortization } from './debt.loan.amortization/index.ts';
+import { calculator as debtPayoffPlanner } from './debt.payoff.planner/index.ts';
+import { calculator as debtRefinanceBreakEven } from './debt.refinance.break_even/index.ts';
+import { calculator as debtTransferBalanceTransfer } from './debt.transfer.balance_transfer/index.ts';
+import { calculator as taxCapitalGainsEstimator } from './tax.capital_gains.estimator/index.ts';
+import { calculator as taxDeductionsStandardVsItemized } from './tax.deductions.standard_vs_itemized/index.ts';
+import { calculator as taxFederalEstimator } from './tax.federal.estimator/index.ts';
+import { calculator as taxFederalMarginalExplorer } from './tax.federal.marginal_explorer/index.ts';
+import { calculator as taxWithholdingCheck } from './tax.withholding.check/index.ts';
+import { calculator as retirementAccountsLimitChecker } from './retirement.accounts.limit_checker/index.ts';
+import { calculator as retirementAccountsTraditionalVsRoth } from './retirement.accounts.traditional_vs_roth/index.ts';
+import { calculator as retirementNeedsAnalysis } from './retirement.needs.analysis/index.ts';
+import { calculator as retirementNeedsSavingsGap } from './retirement.needs.savings_gap/index.ts';
+import { calculator as retirementRmdCalculator } from './retirement.rmd.calculator/index.ts';
+import { calculator as retirementWithdrawalExplorer } from './retirement.withdrawal.explorer/index.ts';
+
+export * from './framework.ts';
+export { parseCsv, guessColumns, toTransactions, categorize, DEFAULT_RULES } from './budget.import.bank_csv/csv.ts';
+export type { ColumnMap, Txn, CategoryRule } from './budget.import.bank_csv/csv.ts';
+
+export const calculators: Calculator[] = [planningGoalsPlanner, planningGoalsPriority, tvmCashflowNpvIrr, tvmCoreSolver, tvmInflationImpact, tvmInflationRealReturn, tvmRulesRuleOf72, pictureRatiosDashboard, pictureSnapshotsTracker, pictureStatementsCashFlow, pictureStatementsNetWorth, budgetImportBankCsv, budgetPlanBuilder, budgetReserveEmergencyFund, budgetReserveSinkingFunds, debtConsolidationCompare, debtLoanAmortization, debtPayoffPlanner, debtRefinanceBreakEven, debtTransferBalanceTransfer, taxCapitalGainsEstimator, taxDeductionsStandardVsItemized, taxFederalEstimator, taxFederalMarginalExplorer, taxWithholdingCheck, retirementAccountsLimitChecker, retirementAccountsTraditionalVsRoth, retirementNeedsAnalysis, retirementNeedsSavingsGap, retirementRmdCalculator, retirementWithdrawalExplorer];
+
+export const calculatorMap = new Map(calculators.map((c) => [c.manifest.id, c]));

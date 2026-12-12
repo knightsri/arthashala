@@ -1,0 +1,1 @@
+{ "source": "Hand computation (1.03^20 = 1.806111).", "cases": [ { "name": "1,000 over 20 years at 3%", "year": 2026, "inputs": { "amount": 1000, "years": 20, "inflation": 3 }, "expect": { "future_cost": "1806.11", "purchasing_power": "553.68" }, "tolerance": 0.01 } ] }

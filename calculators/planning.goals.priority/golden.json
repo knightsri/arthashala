@@ -1,0 +1,6 @@
+{
+  "source": "Hand computation: score = importance x urgency, monthly = amount / months.",
+  "cases": [
+    { "name": "Two goals", "year": 2026, "inputs": { "goals": [ { "name": "A", "amount": 1200, "months": 12, "importance": 5, "urgency": 5 }, { "name": "B", "amount": 600, "months": 6, "importance": 2, "urgency": 2 } ] }, "expect": { "total_monthly": "200" } }
+  ]
+}

@@ -1,0 +1,1 @@
+{ "source": "Fisher equation, hand computation.", "cases": [ { "name": "7% nominal, 3% inflation", "year": 2026, "inputs": { "nominal": 7, "inflation": 3 }, "expect": { "real": "3.8835", "approx": "4" }, "tolerance": 0.0001 } ] }

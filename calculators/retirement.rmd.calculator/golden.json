@@ -1,0 +1,5 @@
+{ "source": "26 CFR 1.401(a)(9)-9(c) Uniform Lifetime Table: age 75 period 24.6, age 74 period 25.5.", "cases": [
+  { "name": "Born 1951, 2026", "year": 2026, "inputs": { "birth_year": 1951, "balance": 500000, "distribution_year": 2026 }, "expect": { "rmd": "20325.2", "period": "24.6" }, "tolerance": 0.01 },
+  { "name": "Born 1952, 2026", "year": 2026, "inputs": { "birth_year": 1952, "balance": 500000, "distribution_year": 2026 }, "expect": { "rmd": "19607.84", "period": "25.5" }, "tolerance": 0.01 },
+  { "name": "Too young", "year": 2026, "inputs": { "birth_year": 1960, "balance": 500000, "distribution_year": 2026 }, "expect": { "rmd": "0" } }
+] }

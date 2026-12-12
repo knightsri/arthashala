@@ -1,0 +1,1 @@
+{ "source": "Hand computation; matches spreadsheet NPV/IRR.", "cases": [ { "name": "Three-year project", "year": 2026, "inputs": { "rate": 10, "cashflows": [ { "amount": -1000 }, { "amount": 500 }, { "amount": 500 }, { "amount": 500 } ] }, "expect": { "npv": "243.426", "irr": "23.3752" }, "tolerance": 0.001 } ] }

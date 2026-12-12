@@ -1,0 +1,3 @@
+{ "source": "Hand computation: 2026 MFJ standard deduction and SALT cap from Rev. Proc. 2025-32 and Public Law 119-21.", "cases": [
+  { "name": "Default MFJ", "year": 2026, "inputs": {}, "expect": { "standard": "32200", "itemized": "28200", "salt_allowed": "14500", "difference": "-4000" } }
+] }

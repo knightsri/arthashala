@@ -1,0 +1,1 @@
+{ "source": "ln(2)/ln(1.08) = 9.0065.", "cases": [ { "name": "8%", "year": 2026, "inputs": { "rate": 8 }, "expect": { "rule72": "9", "exact": "9.0065" }, "tolerance": 0.0001 } ] }

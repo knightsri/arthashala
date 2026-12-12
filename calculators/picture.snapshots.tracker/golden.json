@@ -1,0 +1,1 @@
+{ "source": "Hand computation.", "cases": [ { "name": "Three snapshots", "year": 2026, "inputs": {}, "expect": { "latest": "31600", "change": "13600" } } ] }

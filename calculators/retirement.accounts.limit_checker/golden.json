@@ -1,0 +1,6 @@
+{ "source": "Notice 2025-67 (2026) and Notice 2026-66 (2027); phase-out formula from IRS Publication 590-A worksheets.", "cases": [
+  { "name": "Age 51 covered single above phase-out (2026)", "year": 2026, "inputs": {}, "expect": { "deferral_limit": "32500", "deferral_room": "20500", "ira_limit": "8600", "deductible_ira": "0", "roth_limit": "8600", "roth_catch_up_required": "no" } },
+  { "name": "Age 61 super catch-up (2026)", "year": 2026, "inputs": { "birth_year": 1965 }, "expect": { "deferral_limit": "35750" } },
+  { "name": "Midway through the deduction phase-out (2026)", "year": 2026, "inputs": { "magi": 86000 }, "expect": { "deductible_ira": "4300" } },
+  { "name": "Under 50 in 2027", "year": 2027, "inputs": { "birth_year": 1990 }, "expect": { "deferral_limit": "25500", "ira_limit": "7500" } }
+] }

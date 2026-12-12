@@ -1,0 +1,1 @@
+{ "source": "Hand computation.", "cases": [ { "name": "Default", "year": 2026, "inputs": {}, "expect": { "target": "18000", "gap": "13500", "months_to_goal": "34" } } ] }

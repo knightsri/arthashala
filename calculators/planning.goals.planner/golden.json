@@ -1,0 +1,8 @@
+{
+  "source": "Hand computation of the annuity payment formula; checked with a spreadsheet PMT function.",
+  "cases": [
+    { "name": "Zero return", "year": 2026, "inputs": { "target": 12000, "current_savings": 0, "months": 24, "annual_return": 0 }, "expect": { "monthly": "500" } },
+    { "name": "4% return, 2,000 saved", "year": 2026, "inputs": { "target": 12000, "current_savings": 2000, "months": 24, "annual_return": 4 }, "expect": { "monthly": "394.25" }, "tolerance": 0.01 },
+    { "name": "Already on track", "year": 2026, "inputs": { "target": 1000, "current_savings": 2000, "months": 12, "annual_return": 0 }, "expect": { "monthly": "0" } }
+  ]
+}

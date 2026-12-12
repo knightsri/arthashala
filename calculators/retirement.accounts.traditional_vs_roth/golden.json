@@ -1,0 +1,4 @@
+{ "source": "Hand computation: equal rates give equal results (commutative multiplication).", "cases": [
+  { "name": "Equal tax rates", "year": 2026, "inputs": { "contribution": 1000, "years": 10, "annual_return": 0, "tax_rate_now": 20, "tax_rate_later": 20 }, "expect": { "traditional": "800", "roth": "800", "difference": "0" } },
+  { "name": "Lower rate later favors traditional", "year": 2026, "inputs": { "contribution": 1000, "years": 1, "annual_return": 10, "tax_rate_now": 25, "tax_rate_later": 10 }, "expect": { "traditional": "990", "roth": "825" } }
+] }

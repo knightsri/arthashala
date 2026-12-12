@@ -1,0 +1,1 @@
+{ "source": "Hand computation.", "cases": [ { "name": "Default", "year": 2026, "inputs": {}, "expect": { "income": "5200", "expenses": "3320", "savings": "400", "surplus": "1480" } } ] }

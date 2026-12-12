@@ -1,0 +1,1 @@
+{ "source": "Hand computation against benchmarks pack defaults.", "cases": [ { "name": "Default household", "year": 2026, "inputs": {}, "expect": { "emergency_months": "3.9759", "current_ratio": "6.2857", "housing_ratio": "24.2647", "dti": "33.6765", "savings_rate": "11.0294" }, "tolerance": 0.0001 } ] }

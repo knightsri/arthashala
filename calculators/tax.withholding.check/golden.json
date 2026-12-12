@@ -1,0 +1,3 @@
+{ "source": "Hand computation using IRC 6654 safe-harbor shares.", "cases": [
+  { "name": "Default", "year": 2026, "inputs": {}, "expect": { "projected_withholding": "8680", "balance": "-1120", "safe_harbor": "8820", "extra_per_paycheck": "17.5" } }
+] }

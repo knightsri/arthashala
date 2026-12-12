@@ -1,0 +1,3 @@
+{ "source": "Hand computation: zero return and zero inflation, 4% lasts 25 years.", "cases": [
+  { "name": "Zero return", "year": 2026, "inputs": { "portfolio": 100000, "withdrawal_rate": 4, "annual_return": 0, "inflation": 0, "years": 30 }, "expect": { "first_withdrawal": "4000", "lasted_years": "25", "ending_balance": "0" } }
+] }

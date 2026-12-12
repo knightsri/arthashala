@@ -1,0 +1,5 @@
+{ "source": "Hand computation from Rev. Proc. 2025-32 (2026) and Rev. Proc. 2026-35 (2027) bracket and standard deduction tables, using the bracket formula.", "cases": [
+  { "name": "Single wage earner 2026", "year": 2026, "inputs": { "filing_status": "single", "wages": 72000, "pretax_retirement": 4000, "taxable_interest": 300 }, "expect": { "agi": "68300", "taxable_income": "52200", "federal_income_tax": "6196", "marginal_rate": "22" } },
+  { "name": "Single wage earner 2027", "year": 2027, "inputs": { "filing_status": "single", "wages": 72000, "pretax_retirement": 4000, "taxable_interest": 300 }, "expect": { "taxable_income": "51700", "federal_income_tax": "5948", "marginal_rate": "12" } },
+  { "name": "Income below the standard deduction", "year": 2026, "inputs": { "filing_status": "single", "wages": 15000, "pretax_retirement": 0, "taxable_interest": 0 }, "expect": { "taxable_income": "0", "federal_income_tax": "0" } }
+] }

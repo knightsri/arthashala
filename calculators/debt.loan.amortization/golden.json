@@ -1,0 +1,5 @@
+{ "source": "Standard amortization formula; 200,000 at 6% for 360 months = 1,199.10 (matches published mortgage tables).", "cases": [
+  { "name": "30-year mortgage", "year": 2026, "inputs": { "principal": 200000, "rate": 6, "term_months": 360, "extra_monthly": 0 }, "expect": { "payment": "1199.1", "months": "360" } },
+  { "name": "Zero-rate loan", "year": 2026, "inputs": { "principal": 1200, "rate": 0, "term_months": 12, "extra_monthly": 0 }, "expect": { "payment": "100", "total_interest": "0" } },
+  { "name": "Extra payments shorten the loan", "year": 2026, "inputs": { "principal": 25000, "rate": 7.5, "term_months": 60, "extra_monthly": 100 }, "expect": { "payment": "500.95", "months": "49" } }
+] }

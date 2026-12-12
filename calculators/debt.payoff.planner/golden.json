@@ -1,0 +1,4 @@
+{ "source": "Monthly simulation; avalanche must never cost more interest than snowball. Values cross-checked with an independent Python simulation.", "cases": [
+  { "name": "Budget below minimums", "year": 2026, "inputs": { "monthly_budget": 100 }, "expect": {}, "error": "less than the total of the minimum payments" },
+  { "name": "Single debt equals amortization", "year": 2026, "inputs": { "debts": [ { "name": "Loan", "balance": 1200, "rate": 0, "min_payment": 100 } ], "monthly_budget": 100, "strategy": "avalanche" }, "expect": { "months": "12", "total_interest": "0" } }
+] }

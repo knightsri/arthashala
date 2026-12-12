@@ -1,0 +1,6 @@
+{ "source": "Hand computation over a fixed sample.", "cases": [ { "name": "Sample transactions", "year": 2026, "inputs": { "months": 2, "transactions": [
+  { "date": "2026-01-02", "description": "RENT", "amount": -1500, "category": "Housing" },
+  { "date": "2026-01-05", "description": "CITY MARKET", "amount": -210.55, "category": "Groceries" },
+  { "date": "2026-01-15", "description": "PAYROLL", "amount": 2600, "category": "Income" },
+  { "date": "2026-01-20", "description": "TRANSFER TO SAVINGS", "amount": -500, "category": "Transfers" }
+] }, "expect": { "spending": "1710.55", "income": "2600", "monthly_spending": "855.275" } } ] }

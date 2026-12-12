@@ -1,0 +1,4 @@
+{ "source": "Hand computation: 2026 single 15% band begins at 49,450 (Rev. Proc. 2025-32), so all gains above a 60,000 base are taxed at 15%.", "cases": [
+  { "name": "All gains in the 15% band", "year": 2026, "inputs": {}, "expect": { "lt_tax": "2250", "niit": "0", "gains_tax": "2250" } },
+  { "name": "Gains straddling the 0% band", "year": 2026, "inputs": { "ordinary_taxable_income": 40000, "lt_gains": 20000, "st_gains": 0, "magi": 76100 }, "expect": { "lt_tax": "1582.5" } }
+] }

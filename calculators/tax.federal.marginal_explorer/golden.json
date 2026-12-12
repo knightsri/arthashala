@@ -1,0 +1,3 @@
+{ "source": "Hand computation: 1,000 more taxable income inside the 22% bracket (2026 single) adds 220.", "cases": [
+  { "name": "Inside one bracket", "year": 2026, "inputs": { "filing_status": "single", "wages": 72000, "pretax_retirement": 4000, "taxable_interest": 300, "extra_income": 1000 }, "expect": { "extra_tax": "220", "true_marginal": "22", "bracket": "22" } }
+] }
