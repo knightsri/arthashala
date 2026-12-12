@@ -71,16 +71,16 @@ People with income that has no withholding, such as freelancers, landlords and i
 
 ### The underpayment penalty
 
-If you pay too little during the year, the IRS may charge an **underpayment penalty**. It works like interest on the amount that was short, for the time it was short. Form 2210 is used to figure it. Publication 505 explains that no penalty generally applies if the balance due after withholding and credits is below a small amount set in the law, or if you had no tax liability for a full prior year.
+If you pay too little during the year, the IRS may charge an **underpayment penalty**. It works like interest on the amount that was short, for the time it was short. Form 2210 is used to figure it. Publication 505 explains that no penalty generally applies if the balance due after withholding and credits is below {{tax.estimated.penalty_threshold}}, or if you had no tax liability for a full prior year.
 
 ### Safe harbor
 
 A **safe harbor** is a test that, if met, protects you from the penalty even if you still owe a balance at filing. As described in IRS Publication 505, you are generally safe if your withholding plus timely estimated payments are at least the smaller of:
 
-1. 90 percent of this year's tax, or
-2. 100 percent of last year's tax, as long as last year's return covered a full 12 months.
+1. {{tax.estimated.safe_harbor_current_year}} of this year's tax, or
+2. {{tax.estimated.safe_harbor_prior_year}} of last year's tax, as long as last year's return covered a full 12 months.
 
-There is a stricter version for higher-income households. If last year's AGI was above the higher-income line listed in Publication 505, the prior-year test rises from 100 percent to 110 percent of last year's tax. These percentages are set in the tax law, not adjusted each year.
+There is a stricter version for higher-income households. If last year's AGI was above {{tax.estimated.high_income_agi|single}} ({{tax.estimated.high_income_agi|mfs}} if married filing separately), the prior-year test rises from {{tax.estimated.safe_harbor_prior_year}} to {{tax.estimated.safe_harbor_prior_year_high_income}} of last year's tax. These percentages are set in the tax law, not adjusted each year.
 
 The prior-year test is useful because last year's tax is a known number. Even if this year's income jumps, matching last year's tax can keep you clear of the penalty.
 
@@ -93,7 +93,7 @@ Withholding is generally treated as paid evenly over the year, no matter when it
 In words: the required amount is the smaller of the two tests; compare it with what you will have paid by year end.
 
 ```formula
-Required payment = min(90% × this year's tax, 100% or 110% × last year's tax)   (IRS Pub 505)
+Required payment = min(current-year share × this year's tax, prior-year share × last year's tax)   (IRS Pub 505)
 Projected payments = withheld to date + per-paycheck withholding × paychecks left + estimated payments
 Shortfall = max(0, required payment − projected payments)
 Extra per paycheck = shortfall ÷ paychecks left
@@ -103,18 +103,16 @@ Extra per paycheck = shortfall ÷ paychecks left
 
 Aiyana is 41, single and lives in Minneapolis. She works full time as a graphic designer and also does freelance projects on weekends. Her freelance income has no tax withheld, and she did not list it on her W-4. It is late August.
 
-- Last year's total tax: $7,400, with AGI of $68,000. That AGI is well under the higher-income line in Publication 505, so her prior-year test is 100 percent.
+- Last year's total tax: $7,400, with AGI of $68,000. That AGI is well under {{tax.estimated.high_income_agi|single}}, so her prior-year test is {{tax.estimated.safe_harbor_prior_year}}.
 - Assumed projected tax for this year: $9,800. (This is a made-up figure for the example. Use the estimator to project your own.)
 - Withheld so far: $4,100.
 - Withholding per paycheck: $260, with 8 paychecks left.
 
 **Step 1: Find the required payment.**
 
-```formula
-90% × 9,800 = 8,820
-100% × 7,400 = 7,400
-Required payment = min(8,820, 7,400) = 7,400
-```
+- Current-year test: {{tax.estimated.safe_harbor_current_year}} of $9,800 is $8,820.
+- Prior-year test: {{tax.estimated.safe_harbor_prior_year}} of $7,400 is $7,400.
+- The required payment is the smaller of the two: **$7,400**.
 
 **Step 2: Project what she will have paid.**
 
@@ -136,7 +134,7 @@ If Aiyana gives her employer a new W-4 with about $153 in Step 4(c), she meets t
 - **Leaving Step 2 blank with two jobs or two working spouses.** Each job then withholds as if it were the only one.
 - **Forgetting side income.** Freelance, rental and investment income usually have no withholding unless you plan for it.
 - **Confusing "no penalty" with "nothing owed."** Meeting a safe harbor stops the penalty, not the balance due.
-- **Using the 100 percent test when the 110 percent test applies.** Check last year's AGI against the line in Publication 505.
+- **Using the {{tax.estimated.safe_harbor_prior_year}} test when the {{tax.estimated.safe_harbor_prior_year_high_income}} test applies.** Check last year's AGI against {{tax.estimated.high_income_agi|single}}.
 - **Never updating the W-4.** Marriage, a new baby, a second job or a big raise can all throw withholding off.
 
 ## Try it
