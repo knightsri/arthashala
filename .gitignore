@@ -1,0 +1,18 @@
+# Private planning documents (not published)
+docs/PRD.md
+docs/BUILD_PROMPT.md
+
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+release/
+.DS_Store
+Thumbs.db

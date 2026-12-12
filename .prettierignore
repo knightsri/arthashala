@@ -1,0 +1,5 @@
+dist
+pnpm-lock.yaml
+content
+docs/PRD.md
+docs/BUILD_PROMPT.md
