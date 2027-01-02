@@ -68,7 +68,7 @@ ENV SOURCE_DATE_EPOCH=${SOURCE_DATE_EPOCH} \
 RUN pnpm build
 
 # ---------------------------------------------------------------------------
-FROM nginxinc/nginx-unprivileged:1.29-alpine AS serve
+FROM nginxinc/nginx-unprivileged:1.31-alpine AS serve
 COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
 COPY docker/security-headers.conf /etc/nginx/snippets/security-headers.conf
 COPY docker/common-headers.conf /etc/nginx/snippets/common-headers.conf
